@@ -13,10 +13,13 @@ def tandai(s, i): sys.argv = ['x', s, i]; jadwal.main()
 K = dict(GEMINI_API_KEY='x', ZERNIO_API_KEY='x', ZERNIO_AKUN='a'); eq = lambda a, b: a == b or sys.exit(f'GAGAL {a} != {b}')
 eq(pilih(), ('buat', 'warisan-17/1')); tandai('siap', 'warisan-17/1'); eq(pilih(), ('tunggu', 'warisan-17/1')); eq(pilih(ZERNIO_API_KEY='x'), ('posting', 'warisan-17/1')); eq(pilih(**K), ('posting', 'warisan-17/1'))
 # Gemini tiruan: kerangka musim & naskah part
-CT = json.load(open(A + '/cerita/warisan-17/part-4/episode.json')); minta = []
+CT = json.load(open(A + '/cerita/warisan-17/part-4/episode.json')); minta = []; tebak = []
 def palsu(p, **k):
     minta.append(p)
-    if p.startswith('Buat kerangka'): return json.dumps({'premis': 'p', 'rahasia': 'r', 'tokoh_baru': {}, 'part': [dict(judul='j', ringkasan='r', petunjuk='p', gantungan='g')] * 5, 'ringkasan_akhir': 'x', 'misteri_berikut': 'm3'}), []
+    if p.startswith('Kamu penonton'): return json.dumps({'tebakan': ['a', 'b', 'c']}), []
+    if p.startswith('Jawaban asli'): tebak.append(1); return json.dumps({'kena': len(tebak) == 1, 'tebakan': 'a'}), []   # versi pertama ketebak -> harus ditulis ulang
+    if p.startswith('Buat kerangka'):
+        ambil = lambda a, b: json.loads(p.split(a)[1].split(b)[0]); kons = list(ambil('persis): ', '\nJENIS')); kej = ambil('(tulis persis): ', '\nSuasana'); return json.dumps({'konsep': kons[0], 'jenis_kejutan': kej[0], 'premis': 'p', 'rahasia': 'r', 'tokoh_baru': {}, 'part': [dict(judul='j', ringkasan='r', petunjuk='p', gantungan='g')] * 5, 'ringkasan_akhir': 'x', 'misteri_berikut': 'm3'}), []
     return json.dumps({k: CT[k] for k in ('judul', 'shot', 'sampul', 'caption', 'pertanyaan')}), []
 gemini.generate = palsu
 tandai('mengirim', 'warisan-17/1')
@@ -31,7 +34,7 @@ for i in semua:
         elif h == 4: assert a[1] == i and a[0] in ('posting', 'buat_posting'), a; tandai('tayang', i); tgl.append(hari)
         else: assert a[0] == 'tunggu', (a, i, h)
 eq({(b - a).days for a, b in zip(tgl, tgl[1:])}, {4}); nomor = [json.load(open(f'{D}/cerita/{i}/episode.json'.replace('/' + i.split('/')[1] + '/', '/part-' + i.split('/')[1] + '/')))['part'] for i in semua]; eq(nomor, list(range(2, 21)))
-bocor = [p for p in minta if 'bagian 5' not in p and p.startswith('Tulis') and 'JANGAN dibocorkan' not in p]; eq(bocor, []); print('jadwal OK: part 1 -', nomor[-1], tgl[0], '-', tgl[-1])
+bocor = [p for p in minta if 'bagian 5' not in p and p.startswith('Tulis') and 'JANGAN dibocorkan' not in p]; eq(bocor, []); kr = [p for p in minta if p.startswith('Buat kerangka')]; eq((len(kr), 'TERLALU MUDAH' in kr[1]), (3, True)); km = [json.load(open(f'{D}/cerita/{m}/cerita.json')) for m in ('warisan-17', 'musim-2', 'musim-3', 'musim-4')]; eq((len({x['konsep'] for x in km}), len({x['jenis_kejutan'] for x in km})), (4, 4)); print('konsep berganti:', *[x['konsep'] for x in km], sep=' | '); print('jadwal OK: part 1 -', nomor[-1], tgl[0], '-', tgl[-1])
 class R:
     def __init__(s, c, j): s.status_code, s.j, s.text = c, j, str(j)
     def json(s): return s.j

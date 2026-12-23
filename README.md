@@ -18,3 +18,5 @@ Kalau `ZERNIO_AKUN` kosong, video tayang di semua akun yang terhubung dan platfo
 
 Actions > Warisan Otomatis > Run workflow: `cek` = lihat akun Zernio, `uji` = tes tanpa Gemini dan tanpa posting, `buat_ulang` = render ulang.
 Mengubah jadwal: ganti `jeda_hari` di `status.json`. Uji lokal: `python3 uji.py`.
+
+Tiap misteri selesai, konsep dan jenis kejutannya berganti (daftar `KONSEP` dan `KEJUTAN` di `pipeline/naskah.py`). Kerangka baru diuji dulu: kalau jawabannya tertebak dari Part 1-4, ditulis ulang sampai 3 kali.
