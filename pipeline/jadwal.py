@@ -18,7 +18,7 @@ def catat(tx):
     if os.environ.get('GITHUB_STEP_SUMMARY'): open(os.environ['GITHUB_STEP_SUMMARY'], 'a').write(tx + '\n\n')
 def pilih():
     st = baca(F); E = os.environ.get; paksa = (E('IN_PART') or '').strip(); mode = E('IN_MODE') or 'normal'
-    kunci = bool(E('ZERNIO_API_KEY')) and bool((E('ZERNIO_AKUN') or '').strip()); gem = bool(E('GEMINI_API_KEY')); P = st['part']
+    kunci = bool(E('ZERNIO_API_KEY')); gem = bool(E('GEMINI_API_KEY')); P = st['part']
     if mode == 'uji': return keluar(aksi='uji', id=paksa or 'warisan-17/2')
     if mode == 'cek': return keluar(aksi='cek', id='-')
     macet = [i for i, v in P.items() if v['status'] == 'mengirim']
@@ -35,7 +35,7 @@ def pilih():
     s = P.get(idp, {}).get('status'); tgl = [v['tanggal'] for v in P.values() if v['status'] == 'tayang']
     lewat = (kini() - datetime.date.fromisoformat(max(tgl))).days if tgl else 999
     if s == 'siap' and mode != 'buat_ulang':
-        if not kunci: catat(f'{idp} sudah siap di Releases. Posting menunggu secret ZERNIO_API_KEY dan variable ZERNIO_AKUN.'); return keluar(aksi='tunggu', id=idp)
+        if not kunci: catat(f'{idp} sudah siap di Releases. Posting menunggu secret ZERNIO_API_KEY.'); return keluar(aksi='tunggu', id=idp)
         if lewat < st['jeda_hari'] and not paksa: catat(f'{idp} siap, tayang {st["jeda_hari"] - lewat} hari lagi.'); return keluar(aksi='tunggu', id=idp)
         return keluar(aksi='posting', id=idp)
     if tgl and lewat < st['jeda_hari'] - 1 and not paksa: catat(f'Belum jadwalnya: {idp} tayang {st["jeda_hari"] - lewat} hari lagi.'); return keluar(aksi='tunggu', id=idp)   # H-1: video disiapkan

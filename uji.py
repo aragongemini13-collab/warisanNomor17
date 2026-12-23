@@ -11,7 +11,7 @@ def pilih(**e):
     return out['aksi'], out['id']
 def tandai(s, i): sys.argv = ['x', s, i]; jadwal.main()
 K = dict(GEMINI_API_KEY='x', ZERNIO_API_KEY='x', ZERNIO_AKUN='a'); eq = lambda a, b: a == b or sys.exit(f'GAGAL {a} != {b}')
-eq(pilih(), ('buat', 'warisan-17/1')); tandai('siap', 'warisan-17/1'); eq(pilih(), ('tunggu', 'warisan-17/1')); eq(pilih(ZERNIO_API_KEY='x'), ('tunggu', 'warisan-17/1')); eq(pilih(**K), ('posting', 'warisan-17/1'))
+eq(pilih(), ('buat', 'warisan-17/1')); tandai('siap', 'warisan-17/1'); eq(pilih(), ('tunggu', 'warisan-17/1')); eq(pilih(ZERNIO_API_KEY='x'), ('posting', 'warisan-17/1')); eq(pilih(**K), ('posting', 'warisan-17/1'))
 # Gemini tiruan: kerangka musim & naskah part
 CT = json.load(open(A + '/cerita/warisan-17/part-4/episode.json')); minta = []
 def palsu(p, **k):
@@ -49,4 +49,5 @@ for mode, kode in (('ok', 0), ('putus', 4), ('tolak', 3)):
         try: posting.main(); c = 0
         except SystemExit as e: c = e.code
     eq(c, kode)
-eq([x['platforms'][0]['accountId'] for x in kirim], ['2', '3']); print('posting OK (hanya akun yang disebut)'); shutil.rmtree(D)
+eq([x['platforms'][0]['accountId'] for x in kirim], ['2', '3'])
+with M.patch.dict(os.environ, {'ZERNIO_AKUN': ''}): eq([a[2] for a in posting.dipilih([('tiktok', 'dimasnarik30', '1'), ('tiktok', 'arsipbumi.id', '4'), ('tiktok', 'saudarasekandung.id', '5')])], ['5']); print('posting OK (hanya akun yang disebut)'); shutil.rmtree(D)

@@ -6,9 +6,9 @@ Seri animasi misteri bersambung. **1 part tayang setiap 4 hari**, dicek tiap har
 |---|---|---|
 | Secret | `GEMINI_API_KEY` | untuk suara & naskah baru |
 | Secret | `ZERNIO_API_KEY` | untuk posting |
-| Variable | `ZERNIO_AKUN` | nama akun tujuan, pisahkan koma. Contoh `akunku` atau `tiktok:akunku,instagram:akunku` |
+| Variable (opsional) | `ZERNIO_AKUN` | batasi akun tujuan, pisahkan koma. Contoh `akunku` atau `tiktok:akunku,instagram:akunku` |
 
-Selama `ZERNIO_AKUN` kosong, tidak ada yang diposting. Akun yang tidak disebut tidak pernah dipakai.
+Kalau `ZERNIO_AKUN` kosong, video tayang di semua akun TikTok/Instagram/YouTube yang terhubung di kunci Zernio itu (akun Dimas Narik & Arsip Bumi selalu dilewati).
 
 ## Cara kerja
 - `cerita/<cerita>/part-N/episode.json`: naskah + adegan. Part 1-5 Warisan 17 sudah ada. Serial ini tidak berhenti: tiap 5 part satu misteri terjawab dan misteri baru muncul. Raka & Bayu tetap, nomor part lanjut terus. `musim-2` (kunci 18, Part 6-10) kerangkanya sudah ada; musim 3 dan seterusnya dibuat Gemini.

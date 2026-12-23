@@ -1,4 +1,5 @@
-"""Posting ke akun yang DISEBUT di variable ZERNIO_AKUN (mis. "@warisan17, tiktok:akunku"). Repo boleh privat: video diunggah langsung ke Zernio.
+"""Posting ke semua akun TikTok/Instagram/YouTube yang terhubung di ZERNIO_API_KEY (kecuali akun seri lain di BUKAN).
+Variable ZERNIO_AKUN (opsional) membatasi tujuan, mis. "tiktok:akunku". Repo boleh privat: video diunggah langsung ke Zernio.
 posting.py cek | posting.py <folder: video.mp4, sampul.png, caption.json> <hasil.json>"""
 import json, os, subprocess, sys
 import requests
@@ -11,9 +12,11 @@ def api(m, p, **k):
 def akun():
     r = api('GET', '/accounts'); A = r.get('accounts', r.get('data', r)) if isinstance(r, dict) else r
     return [(a.get('platform', '').lower(), (a.get('username') or '').lstrip('@').lower(), a.get('_id') or a.get('id')) for a in A if isinstance(a, dict)]
+BUKAN = ('dimasnarik', 'arsipbumi')   # akun seri lain: tidak pernah dipakai walau ikut terhubung
 def dipilih(A):
+    A = [a for a in A if not a[1].replace('.', '').replace('_', '').startswith(BUKAN)]
     mau = [x.strip().lower().replace('@', '') for x in os.environ.get('ZERNIO_AKUN', '').split(',') if x.strip()]
-    return [a for a in A if any(m == a[1] or m == f'{a[0]}:{a[1]}' for m in mau) and a[0] in ('tiktok', 'instagram', 'youtube')]
+    return [a for a in A if (not mau or any(m == a[1] or m == f'{a[0]}:{a[1]}' for m in mau)) and a[0] in ('tiktok', 'instagram', 'youtube')]
 def unggah(f, tipe):
     d = api('POST', '/media/presign', json={'filename': os.path.basename(f), 'contentType': tipe, 'size': os.path.getsize(f)}); d = d.get('data', d)
     subprocess.run(['curl', '-sSf', '--retry', '3', '-X', 'PUT', '-H', 'Content-Type: ' + tipe, '-T', f, d['uploadUrl']], check=True); return d['publicUrl']
@@ -22,10 +25,10 @@ def main():
     A = akun(); D = dipilih(A)
     if sys.argv[1] == 'cek':
         for a in A: log(f'- {a[0]}:{a[1]}', '<- TUJUAN POSTING' if a in D else '(tidak dipakai)')
-        if not D: log('Belum ada tujuan. Isi variable ZERNIO_AKUN dengan nama akun di atas.')
+        if not D: log('Belum ada tujuan. Hubungkan TikTok/Instagram di zernio.com.')
         if len(sys.argv) > 2 and not D: sys.exit(1)
         return
-    if not D: raise SystemExit('ZERNIO_AKUN tidak cocok dengan akun mana pun: ' + ', '.join(f'{a[0]}:{a[1]}' for a in A))
+    if not D: raise SystemExit('Tidak ada akun tujuan. Yang terhubung: ' + ', '.join(f'{a[0]}:{a[1]}' for a in A))
     d = sys.argv[1]; C = baca(d + '/caption.json'); hasil, gagal, ragu = {}, [], []
     try: vid = unggah(d + '/video.mp4', 'video/mp4'); cov = unggah(d + '/sampul.png', 'image/png')
     except Exception as e: log('unggah gagal, belum ada yang diposting:', e); sys.exit(3)

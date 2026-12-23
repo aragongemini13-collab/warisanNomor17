@@ -1,7 +1,7 @@
 name: "Warisan Otomatis"
 # Dicek tiap hari 19.10 WIB; tayang 1 part setiap 4 hari (jeda_hari di status.json).
 # Secret : GEMINI_API_KEY (suara & naskah), ZERNIO_API_KEY (posting)
-# Variable: ZERNIO_AKUN = nama akun tujuan. Selama kosong, TIDAK ada yang diposting; video tetap masuk Releases.
+# Tujuan = semua akun yang terhubung di ZERNIO_API_KEY. Variable ZERNIO_AKUN (opsional) untuk membatasi.
 on:
   schedule:
     - cron: '10 12 * * *'
