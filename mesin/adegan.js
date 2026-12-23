@@ -40,7 +40,7 @@ function view([x,y,z,r],t0){const p=1+.045*exp(-(t-t0)*7),s=shake*(f%2?1:-1);c.t
 let shake=0;
 function vinyet(){const q=c.createRadialGradient(270,480,330,270,480,640);q.addColorStop(0,'rgba(30,10,50,0)');q.addColorStop(1,'rgba(30,10,50,.42)');c.fillStyle=q;c.fillRect(0,0,W,H)}
 function mulai(n){f=n;t=n/30;shake=0;c.setTransform(2,0,0,2,0,0);c.fillStyle="#222";c.fillRect(0,0,W,H)}
-function frame(n){mulai(n);let i=SHOTS.length-1;while(i>0&&t<SHOTS[i].a-1e-6)i--;c.save();gambarShot(SHOTS[i]);c.restore();vinyet();const d=t-SHOTS[i].a;if(i&&d<.1){c.fillStyle=`rgba(255,248,230,${.45*(1-d/.1)})`;c.fillRect(0,0,W,H)}teks()}
+function frame(n){mulai(n);let i=SHOTS.length-1;while(i>0&&t<SHOTS[i].a-1e-6)i--;c.save();gambarShot(SHOTS[i]);c.restore();vinyet();const d=t-SHOTS[i].a;if(i&&d<.1){c.fillStyle=`rgba(255,248,230,${.45*(1-d/.1)})`;c.fillRect(0,0,W,H)}teks();tanda()}
 window.setT=(ep,tm)=>{EP=ep;T=tm;CAST={...DASAR,...ep.tokoh};SHOTS=ep.shot.map((s,i)=>({...s,i,a:tm.shot[i][0],b:tm.shot[i][1]}));setTeks(tm)};
 window.sampul=()=>{const S=EP.sampul;t=EP.sampul.t??1.3;mulai(39);T={segments:[],env:[]};c.save();LOKASI.polos("siang",{warna:S.warna||"biru"});glow(270,560,420,.8);const n=S.aktor.length;S.aktor.forEach((a,i)=>aktor(a,i,n,{a:-5,b:5,i:0},.5,true));if(S.benda)g(270,n>1?770:800,S.benda=="kunci"?1.3:1.9,-6,()=>BENDA[S.benda](S.teks));c.restore();vinyet();
  const L=S.judul;c.font='78px Teks';const z=min(74,...L.map(l=>78*500/c.measureText(l).width));L.forEach((l,i)=>teksTebal(l,270,118+i*(z+10),z,i==L.length-1?"#ffd56b":"#fff"));g(270,890,1,-3,()=>{rc(-92,-36,184,62,"#d9503f",12,6);teksTebal("PART "+EP.part,0,12,38,"#fff",8)});return cv.toDataURL('image/png')};
