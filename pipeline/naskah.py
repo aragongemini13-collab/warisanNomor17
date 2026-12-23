@@ -38,7 +38,7 @@ def tanya(prompt, cek, coba=4):
 def cerita_baru():
     """musim berikutnya: tokoh tetap, misteri baru lanjutan dari gantungan musim lalu, nomor part lanjut"""
     urut = baca(os.path.join(AKAR, 'status.json'))['cerita']; lama = [baca(os.path.join(AKAR, 'cerita', x, 'cerita.json')) for x in urut]; L = lama[-1]
-    no = len(lama) + 1; mulai = L['mulai_part'] + L['jumlah_part']; inti = lama[0]['tokoh']
+    no = len(lama) + 1; mulai = L['mulai_part'] + L['jumlah_part']; inti = {**lama[0]['tokoh'], **{k: v for x in lama for k, v in x['tokoh'].items() if k == 'galih'}}
     konsep = terakhir_dipakai(list(KONSEP), lama, 'konsep'); kejutan = terakhir_dipakai(KEJUTAN, lama, 'jenis_kejutan')
     def cek(d):
         P = [f'"{k}" kosong' for k in ('konsep', 'jenis_kejutan', 'premis', 'rahasia', 'part', 'ringkasan_akhir', 'misteri_berikut') if not d.get(k)]
@@ -74,6 +74,7 @@ def naskah_part(idp):
     lalu = [' '.join(q[1] for sh in baca(f)['shot'] for q in sh['naskah']) for f in sorted(glob.glob(os.path.join(AKAR, 'cerita', s, 'part-*', 'episode.json')))]
     urut = baca(os.path.join(AKAR, 'status.json'))['cerita']; latar = [baca(os.path.join(AKAR, 'cerita', x, 'cerita.json'))['ringkasan_akhir'] for x in urut[:urut.index(s)]]
     contoh = baca(folder('warisan-17/4') + '/episode.json')
+    gaya = [[q for sh in baca(folder(i) + '/episode.json')['shot'] for q in sh['naskah']] for i in ('musim-2/3', 'musim-3/3', 'musim-3/5')]
     lain = [w for w in K.get('part', [])[p:]]
     def cek(d):
         d.update(seri=K['seri'], part=no, narator=K['narator'], tokoh=K['tokoh']); P = C.periksa(d)
@@ -89,7 +90,8 @@ Isi part ini: {json.dumps(beat, ensure_ascii=False)}
 Part selanjutnya (jangan didahului): {json.dumps(lain, ensure_ascii=False)}
 Naskah part sebelumnya di musim ini: {json.dumps(lalu, ensure_ascii=False)}
 Latar dari musim lalu (wajib konsisten): {json.dumps(latar, ensure_ascii=False)}
-Aturan: kalimat pertama adalah kait yang langsung bikin penasaran (maks 14 kata). Total 95-125 kata. 9-11 shot. Pembicara "narasi" = suara hati narator (mulut tidak bergerak), atau id tokoh = bicara. Semua angka ditulis dengan huruf. Shot terakhir: narator bicara langsung ke penonton mengajak menebak dengan pertanyaan. Jangan mengaku tahu isi komentar penonton. Bapak sudah meninggal: hanya muncul sebagai kenangan.
+Contoh gaya dan mutu dialog yang harus ditiru (iramanya, humornya, balikannya; BUKAN isinya): {json.dumps(gaya, ensure_ascii=False)}
+Aturan: gambar harus cocok dengan kalimatnya (benda yang disebut harus ada di layar). Kalimat pertama adalah kait yang langsung bikin penasaran (maks 14 kata). Total 95-125 kata. 9-11 shot. Pembicara "narasi" = suara hati narator (mulut tidak bergerak), atau id tokoh = bicara. Semua angka ditulis dengan huruf. Shot terakhir: narator bicara langsung ke penonton mengajak menebak dengan pertanyaan. Jangan mengaku tahu isi komentar penonton. Bapak sudah meninggal: hanya muncul sebagai kenangan.
 Pilihan: lokasi {C.LOKASI}; jenis {C.JENIS} (sisip = benda besar di layar, isi "sisip":{{"nama","teks"}}); waktu {C.WAKTU}; kamera {C.KAMERA}; musik {C.MUSIK}; efek {C.EFEK}; bunyi {C.BUNYI}; emosi {C.EMOSI}; pose {C.POSE}; benda/bawa {C.BENDA}. Maks 2 aktor per shot (3 kalau lebar). Tokoh yang boleh: {list(K['tokoh'])}.
 Sampul: judul 1-3 baris KAPITAL maks 16 huruf per baris, tidak membocorkan jawaban. Hashtag 3-5.
 Balas JSON dengan bentuk persis seperti contoh ini (isinya jangan ditiru):

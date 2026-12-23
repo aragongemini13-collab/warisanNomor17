@@ -7,7 +7,7 @@ on:
     - cron: '10 12 * * *'
   workflow_dispatch:
     inputs:
-      mode: {description: 'normal = sesuai jadwal | buat_ulang = render ulang tanpa posting | uji = tes tanpa Gemini & tanpa posting | cek = lihat akun Zernio | tempel_tanda = tambah nama akun di video yang sudah siap', type: choice, options: [normal, buat_ulang, uji, cek, tempel_tanda], default: normal}
+      mode: {description: 'normal = sesuai jadwal | buat_ulang = render ulang tanpa posting | uji = tes tanpa Gemini & tanpa posting | cek = lihat akun Zernio | uji_naskah = lihat contoh tulisan Gemini tanpa disimpan | tempel_tanda = tambah nama akun di video yang sudah siap', type: choice, options: [normal, buat_ulang, uji, cek, tempel_tanda, uji_naskah], default: normal}
       part: {description: 'Part tertentu, mis. warisan-17/2. Diisi + mode normal = tayang sekarang tanpa menunggu 4 hari', required: false, default: ''}
 permissions: {contents: write, issues: write}
 concurrency: {group: otomatis, cancel-in-progress: false}

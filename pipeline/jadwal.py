@@ -21,6 +21,12 @@ def pilih():
     kunci = bool(E('ZERNIO_API_KEY')); gem = bool(E('GEMINI_API_KEY')); P = st['part']
     if mode == 'uji': return keluar(aksi='uji', id=paksa or 'warisan-17/2')
     if mode == 'cek': return keluar(aksi='cek', id='-')
+    if mode == 'uji_naskah':   # Gemini menulis misteri berikutnya + part pertamanya; hanya ditampilkan, tidak disimpan
+        import naskah, shutil
+        slug = naskah.cerita_baru(); d = os.path.join(AKAR, 'cerita', slug); st['cerita'].append(slug); asli = open(F).read(); tulis(F, st)
+        try: naskah.naskah_part(slug + '/1'); print('KERANGKA', open(d + '/cerita.json').read()); print('NASKAH', open(d + '/part-1/episode.json').read())
+        finally: open(F, 'w').write(asli); shutil.rmtree(d)
+        return keluar(aksi='tunggu', id='-')
     if mode == 'tempel_tanda':
         if P.get(paksa, {}).get('status') != 'siap': raise SystemExit('isi part yang statusnya "siap"')
         return keluar(aksi='tempel_tanda', id=paksa)
@@ -48,7 +54,7 @@ def pilih():
     if not os.path.exists(f):
         if st.get('penulis') != 'gemini': raise SystemExit(f'Naskah {idp} belum ada. Minta Claude menulisnya.')
         import naskah; naskah.naskah_part(idp)
-    if len(sisa) == 3 and s != 'siap' and mode == 'normal': keluar(ingat='ya')
+    if st.get('penulis') != 'gemini' and len(sisa) == 3 and s != 'siap' and mode == 'normal': keluar(ingat='ya')
     keluar(aksi='buat_posting' if kunci and (lewat >= st['jeda_hari'] or paksa) and mode != 'buat_ulang' else 'buat', id=idp)
 def main():
     if sys.argv[1] == 'pilih': return pilih()
