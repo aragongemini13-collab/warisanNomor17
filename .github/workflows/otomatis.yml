@@ -7,7 +7,7 @@ on:
     - cron: '10 12 * * *'
   workflow_dispatch:
     inputs:
-      mode: {description: 'normal = sesuai jadwal | buat_ulang = render ulang tanpa posting | uji = tes tanpa Gemini & tanpa posting | cek = lihat akun Zernio', type: choice, options: [normal, buat_ulang, uji, cek], default: normal}
+      mode: {description: 'normal = sesuai jadwal | buat_ulang = render ulang tanpa posting | uji = tes tanpa Gemini & tanpa posting | cek = lihat akun Zernio | tempel_tanda = tambah nama akun di video yang sudah siap', type: choice, options: [normal, buat_ulang, uji, cek, tempel_tanda], default: normal}
       part: {description: 'Part tertentu, mis. warisan-17/2. Diisi + mode normal = tayang sekarang tanpa menunggu 4 hari', required: false, default: ''}
 permissions: {contents: write, issues: write}
 concurrency: {group: otomatis, cancel-in-progress: false}
@@ -35,6 +35,14 @@ jobs:
         run: |
           python3 pipeline/jadwal.py pilih
           git add cerita status.json; git diff --cached --quiet || { git commit -qm "naskah baru"; git push -q; }
+      - name: Tempel nama akun di video yang sudah siap (suara tidak berubah)
+        if: steps.p.outputs.aksi == 'tempel_tanda'
+        env: {ID: '${{ steps.p.outputs.id }}'}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          TAG=$(echo "$ID" | tr / -); gh release download "$TAG" -p video.mp4 -D lama; mkdir baru
+          ffmpeg -v error -i lama/video.mp4 -i branding/tanda.png -filter_complex "[0:v][1:v]overlay=0:0,format=yuv420p" -c:v libx264 -crf 18 -preset medium -c:a copy -movflags +faststart baru/video.mp4
+          gh release upload "$TAG" baru/video.mp4 --clobber
       - if: steps.p.outputs.aksi == 'cek'
         run: python3 pipeline/posting.py cek
       - if: contains(fromJSON('["buat","buat_posting","uji"]'), steps.p.outputs.aksi)

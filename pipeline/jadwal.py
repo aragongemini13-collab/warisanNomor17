@@ -21,6 +21,9 @@ def pilih():
     kunci = bool(E('ZERNIO_API_KEY')); gem = bool(E('GEMINI_API_KEY')); P = st['part']
     if mode == 'uji': return keluar(aksi='uji', id=paksa or 'warisan-17/2')
     if mode == 'cek': return keluar(aksi='cek', id='-')
+    if mode == 'tempel_tanda':
+        if P.get(paksa, {}).get('status') != 'siap': raise SystemExit('isi part yang statusnya "siap"')
+        return keluar(aksi='tempel_tanda', id=paksa)
     macet = [i for i, v in P.items() if v['status'] == 'mengirim']
     if macet: raise SystemExit(f'{macet[0]} pernah mulai diposting tapi hasilnya tidak tercatat. Cek dulu di TikTok/Instagram. Kalau sudah tayang, ubah statusnya di status.json jadi "tayang"; kalau belum, jadi "siap".')
     sisa = [i for i in urutan(st) if P.get(i, {}).get('status') != 'tayang']
