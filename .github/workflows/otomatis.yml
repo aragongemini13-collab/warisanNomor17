@@ -7,7 +7,7 @@ on:
     - cron: '10 12 * * *'
   workflow_dispatch:
     inputs:
-      mode: {description: 'normal = sesuai jadwal | buat_ulang = render ulang tanpa posting | uji = tes tanpa Gemini & tanpa posting | cek = lihat akun Zernio | uji_naskah = lihat contoh tulisan Gemini tanpa disimpan | tempel_tanda = tambah nama akun di video yang sudah siap', type: choice, options: [normal, buat_ulang, uji, cek, tempel_tanda, uji_naskah], default: normal}
+      mode: {description: 'normal = sesuai jadwal | buat_ulang = render ulang tanpa posting | uji = tes tanpa Gemini & tanpa posting | cek = lihat akun Zernio | uji_cadangan = tes suara cadangan tanpa posting | uji_naskah = lihat contoh tulisan Gemini tanpa disimpan | tempel_tanda = tambah nama akun di video yang sudah siap', type: choice, options: [normal, buat_ulang, uji, cek, tempel_tanda, uji_naskah, uji_cadangan], default: normal}
       part: {description: 'Part tertentu, mis. warisan-17/2. Diisi + mode normal = tayang sekarang tanpa menunggu 4 hari', required: false, default: ''}
 permissions: {contents: write, issues: write}
 concurrency: {group: otomatis, cancel-in-progress: false}
@@ -50,11 +50,11 @@ jobs:
         with: {node-version: '22'}
       - name: Buat video
         if: contains(fromJSON('["buat","buat_posting","uji"]'), steps.p.outputs.aksi)
-        env: {ID: '${{ steps.p.outputs.id }}', AKSI: '${{ steps.p.outputs.aksi }}', WHISPER_MODEL: medium}
+        env: {ID: '${{ steps.p.outputs.id }}', AKSI: '${{ steps.p.outputs.aksi }}', WHISPER_MODEL: medium, IZIN_EDGE: '${{ steps.p.outputs.edge }}', PAKSA_EDGE: "${{ inputs.mode == 'uji_cadangan' && 'ya' || '' }}"}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
           npm i -g --silent playwright@1.56 && npx --yes playwright@1.56 install --with-deps chromium > /dev/null
-          python3 pipeline/buat.py "$ID" $([ "$AKSI" = uji ] && echo --palsu)
+          python3 pipeline/buat.py "$ID" $([ "$AKSI" = uji ] && [ -z "$PAKSA_EDGE" ] && echo --palsu)
       - if: steps.p.outputs.aksi == 'uji'
         uses: actions/upload-artifact@v6
         with: {name: uji, path: hasil/, retention-days: 3}

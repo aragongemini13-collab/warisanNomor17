@@ -16,10 +16,21 @@ def keluar(**k):
 def catat(tx):
     log(tx)
     if os.environ.get('GITHUB_STEP_SUMMARY'): open(os.environ['GITHUB_STEP_SUMMARY'], 'a').write(tx + '\n\n')
+def siaga(st):
+    """Stok naskah: selalu 4 part di depan (sekitar 16 hari), jadi kegagalan Gemini punya banyak hari untuk dicoba lagi.
+    Tidak pernah menghentikan posting: semua kesalahan hanya dicatat."""
+    if st.get('penulis') != 'gemini' or not os.environ.get('GEMINI_API_KEY'): return
+    try:
+        import naskah
+        belum = lambda: [i for i in urutan(st) if st['part'].get(i, {}).get('status') != 'tayang']
+        if len(belum()) < 4: st['cerita'].append(naskah.cerita_baru()); tulis(F, st)
+        k = next((i for i in belum()[:4] if not os.path.exists(folder(i) + '/episode.json')), None)
+        if k: naskah.naskah_part(k)
+    except (Exception, SystemExit) as e: catat(f'Stok naskah belum bertambah hari ini, dicoba lagi besok: {e}')
 def pilih():
     st = baca(F); E = os.environ.get; paksa = (E('IN_PART') or '').strip(); mode = E('IN_MODE') or 'normal'
     kunci = bool(E('ZERNIO_API_KEY')); gem = bool(E('GEMINI_API_KEY')); P = st['part']
-    if mode == 'uji': return keluar(aksi='uji', id=paksa or 'warisan-17/2')
+    if mode in ('uji', 'uji_cadangan'): return keluar(aksi='uji', id=paksa or 'warisan-17/2')
     if mode == 'cek': return keluar(aksi='cek', id='-')
     if mode == 'uji_naskah':   # Gemini menulis misteri berikutnya + part pertamanya; hanya ditampilkan, tidak disimpan
         import naskah, shutil
@@ -32,6 +43,7 @@ def pilih():
         return keluar(aksi='tempel_tanda', id=paksa)
     macet = [i for i, v in P.items() if v['status'] == 'mengirim']
     if macet: raise SystemExit(f'{macet[0]} pernah mulai diposting tapi hasilnya tidak tercatat. Cek dulu di TikTok/Instagram. Kalau sudah tayang, ubah statusnya di status.json jadi "tayang"; kalau belum, jadi "siap".')
+    if mode == 'normal' and not paksa: siaga(st)
     sisa = [i for i in urutan(st) if P.get(i, {}).get('status') != 'tayang']
     if not sisa:
         if st.get('penulis') != 'gemini': raise SystemExit('Semua naskah sudah tayang. Minta Claude menulis misteri berikutnya.')
@@ -49,6 +61,7 @@ def pilih():
         if lewat < st['jeda_hari'] and not paksa: catat(f'{idp} siap, tayang {st["jeda_hari"] - lewat} hari lagi.'); return keluar(aksi='tunggu', id=idp)
         return keluar(aksi='posting', id=idp)
     if tgl and lewat < st['jeda_hari'] - 1 and not paksa: catat(f'Belum jadwalnya: {idp} tayang {st["jeda_hari"] - lewat} hari lagi.'); return keluar(aksi='tunggu', id=idp)   # H-1: video disiapkan
+    if tgl and lewat >= st['jeda_hari'] + 2: keluar(edge='ya')   # sudah telat 2 hari: izinkan suara cadangan
     f = folder(idp) + '/episode.json'
     if not gem and (not os.path.exists(f) or baca(f)['shot']): catat(f'{idp} butuh suara. Isi secret GEMINI_API_KEY dulu.'); return keluar(aksi='tunggu', id=idp)
     if not os.path.exists(f):

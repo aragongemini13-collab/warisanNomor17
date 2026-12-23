@@ -43,6 +43,13 @@ def gemini_tts(teks, suara, arahan, out):
         log('semua model tts gagal, tunggu 65 detik'); time.sleep(65)
     raise SystemExit('Gemini TTS gagal: ' + last)
 
+def edge_tts(teks, who, K, ke, out):
+    """cadangan terakhir: suara Edge gratis (lebih datar), nada tiap tokoh dibedakan"""
+    from periksa import SUARA
+    v = 'id-ID-GadisNeural' if K['suara'] in SUARA['wanita'] else 'id-ID-ArdiNeural'; nada = [0, 22, -18, 12, -10, 30][ke % 6]
+    subprocess.run(['edge-tts', '--voice', v, f'--pitch={nada:+d}Hz', '--rate=+6%', '--text', teks, '--write-media', out + '.mp3'], check=True, timeout=300)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out + '.mp3', '-ac', '1', '-ar', str(SR), '-c:a', 'pcm_s16le', out], check=True); log('suara cadangan Edge:', who, v, nada); return out
+
 def env(x, n=882):
     s = np.cumsum(np.concatenate([[0], np.pad(x.astype(np.float64), (n // 2, n - n // 2 - 1)) ** 2])); return np.sqrt(np.maximum(s[n:] - s[:-n], 0) / n)[:len(x)]
 
@@ -77,7 +84,12 @@ def isi_kosong(tok, a, b):
 def suara_tokoh(ep, who, lines, d, percobaan=0):
     import align
     K = ep['tokoh'][who]; teks = '\n\n'.join(t for _, t in lines); wav = os.path.join(d, f'{who}.wav')
-    gemini_tts(teks, K['suara'], K.get('arahan', 'natural'), wav)
+    try:
+        if os.environ.get('PAKSA_EDGE') == 'ya': raise SystemExit('uji suara cadangan')
+        gemini_tts(teks, K['suara'], K.get('arahan', 'natural'), wav)
+    except (Exception, SystemExit) as e:
+        if 'ya' not in (os.environ.get('IZIN_EDGE'), os.environ.get('PAKSA_EDGE')): raise
+        log('Gemini gagal, pakai cadangan:', e); edge_tts(teks, who, K, list(ep['tokoh']).index(who), wav)
     x = wavfile.read(wav)[1].astype(np.float32) / 32768; e = env(x); x *= .11 / np.sqrt((e[e > .02] ** 2).mean()); e = env(x)
     rec = kata_terdengar(wav); semua = [q for _, t in lines for tok in t.split() for q in align.expand(tok)]
     T = align.fuzzy_align(semua, rec); cocok = sum(h is not None for h in T) / max(1, len(T)); log(who, f'kejelasan {cocok:.0%}:', ' '.join(r[0] for r in rec))

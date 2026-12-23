@@ -22,3 +22,5 @@ Mengubah jadwal: ganti `jeda_hari` di `status.json`. Uji lokal: `python3 uji.py`
 Tiap misteri selesai, konsep dan jenis kejutannya berganti (daftar `KONSEP` dan `KEJUTAN` di `pipeline/naskah.py`). Kerangka baru diuji dulu: kalau jawabannya tertebak dari Part 1-4, ditulis ulang sampai 3 kali.
 
 Part 1-15 ditulis Claude. Mulai Part 16, Gemini menulis misteri baru (`"penulis": "gemini"` di `status.json`) dan juga mengisi semua suara. Mode `uji_naskah` menampilkan contoh tulisan Gemini tanpa menyimpannya.
+
+Cadangan: stok naskah selalu 4 part di depan; kalau tayangan sudah telat 2 hari karena suara Gemini gagal, suara Edge gratis dipakai.
