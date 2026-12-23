@@ -11,8 +11,11 @@
  ],
  "part": {
   "warisan-17/1": {
-   "status": "mengirim",
-   "tanggal": "2026-12-23"
+   "status": "tayang",
+   "tanggal": "2026-12-23",
+   "tautan": {
+    "tiktok:saudarasekandung.id": "uploading"
+   }
   },
   "warisan-17/2": {
    "status": "siap",
