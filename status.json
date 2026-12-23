@@ -1,11 +1,13 @@
 {
  "jeda_hari": 4,
+ "penulis": "claude",
  "platform": [
   "tiktok"
  ],
  "cerita": [
   "warisan-17",
-  "musim-2"
+  "musim-2",
+  "musim-3"
  ],
  "part": {
   "warisan-17/1": {

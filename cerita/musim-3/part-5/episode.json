@@ -1,0 +1,318 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 15,
+ "judul": "Yang Dia Cari",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  },
+  "ratna": {
+   "nama": "Bu Ratna",
+   "kulit": "#d6a077",
+   "baju": "#8a6fb0",
+   "celana": "#8a6fb0",
+   "rambut": "hijab",
+   "warna_rambut": "#d9764a",
+   "gaya": "gamis",
+   "suara": "Gacrux",
+   "arahan": "lembut seperti ibu-ibu, sedikit berbisik"
+  },
+  "galih": {
+   "nama": "Galih",
+   "kulit": "#c58656",
+   "baju": "#d98a4e",
+   "celana": "#4a4f6b",
+   "rambut": "sisir",
+   "warna_rambut": "#2b1f2a",
+   "gaya": "kemeja",
+   "suara": "Orus",
+   "arahan": "lembut, sopan, dan menahan haru"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "jalan",
+   "waktu": "siang",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Yang saya cari selama ini, adik saya."
+    ]
+   ],
+   "aktor": [],
+   "musik": "haru",
+   "sisip": {
+    "nama": "surat",
+    "teks": "ADIK SAYA"
+   },
+   "bunyi": "ting"
+  },
+  {
+   "lokasi": "polos",
+   "waktu": "siang",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Galih bukan anak Bapak. Dia kakak kandung gue."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "tutup_muka"
+    }
+   ],
+   "musik": "tegang",
+   "opsi": {
+    "warna": "biru"
+   },
+   "efek": [
+    "kaget"
+   ]
+  },
+  {
+   "lokasi": "pasar",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "ratna",
+     "Orang tua kalian sahabat Bapak. Waktu mereka meninggal, Galih dibawa neneknya. Kamu dibawa Bapak."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "ratna",
+     "emosi": "sedih",
+     "pose": "pegang"
+    },
+    {
+     "id": "bayu",
+     "emosi": "menangis",
+     "pose": "diam"
+    }
+   ],
+   "musik": "haru"
+  },
+  {
+   "lokasi": "jalan",
+   "waktu": "sore",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Gue lari ke jalan besar. Yang lari paling depan, malah Bang Raka."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "kaget",
+     "pose": "kepal",
+     "jalan": "kanan",
+     "lihat": "kanan"
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "kepal",
+     "jalan": "kanan",
+     "lihat": "kanan"
+    }
+   ],
+   "musik": "tegang",
+   "kamera": "geser"
+  },
+  {
+   "lokasi": "jalan",
+   "waktu": "sore",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "raka",
+     "Woi, Galih! Lo belum bayar rengginang!"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "marah",
+     "pose": "tunjuk",
+     "keringat": true
+    },
+    {
+     "id": "galih",
+     "emosi": "kaget",
+     "pose": "diam",
+     "bawa": "koper"
+    }
+   ],
+   "musik": "jenaka"
+  },
+  {
+   "lokasi": "jalan",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "galih",
+     "Saya cuma mau lihat dia sehat, Mas."
+    ],
+    [
+     "raka",
+     "Ya udah. Lihatnya tiap hari aja."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "senang",
+     "pose": "pinggang"
+    },
+    {
+     "id": "galih",
+     "emosi": "menangis",
+     "pose": "diam"
+    }
+   ],
+   "musik": "haru"
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Sekandung itu ternyata bukan cuma soal darah. Tapi siapa yang nggak pernah pergi."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "tertawa",
+     "pose": "pinggang"
+    },
+    {
+     "id": "bayu",
+     "emosi": "menangis",
+     "pose": "diam",
+     "emosi2": "senang",
+     "ganti": 0.5
+    },
+    {
+     "id": "galih",
+     "emosi": "senang",
+     "pose": "diam"
+    }
+   ],
+   "musik": "haru",
+   "opsi": {
+    "papan": "KAFE BERTIGA"
+   },
+   "efek": [
+    "pesta"
+   ]
+  },
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "malam",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Malamnya, HP Bapak bunyi. Padahal sudah mati setahun. Ada pesan masuk. Pengirimnya, Bapak."
+    ]
+   ],
+   "aktor": [],
+   "musik": "tegang",
+   "sisip": {
+    "nama": "hp",
+    "teks": "BAPAK"
+   },
+   "bunyi": "sting",
+   "kamera": "miring"
+  },
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Kok bisa? Siapa yang ngirim?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "kaget",
+     "pose": "tutup_muka"
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "pegang",
+     "bawa": "hp",
+     "teks": "BAPAK"
+    }
+   ],
+   "musik": "tegang",
+   "efek": [
+    "tanya"
+   ]
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "DIA BUKAN",
+   "NYARI",
+   "WARISAN"
+  ],
+  "warna": "hijau",
+  "aktor": [
+   {
+    "id": "galih",
+    "emosi": "menangis",
+    "pose": "diam"
+   },
+   {
+    "id": "bayu",
+    "emosi": "menangis",
+    "pose": "diam"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "Selama ini Galih bukan mencari warisan. Siapkan tisu dulu. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Selama ini Galih bukan mencari warisan. Siapkan tisu dulu. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Ternyata yang Dia Cari Selama Ini Aku | Part 15 #shorts",
+  "youtube": "Selama ini Galih bukan mencari warisan. Siapkan tisu dulu.\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "HP Bapak bunyi sendiri. Siapa yang ngirim pesannya? 👇"
+}

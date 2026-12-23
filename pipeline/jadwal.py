@@ -28,6 +28,7 @@ def pilih():
     if macet: raise SystemExit(f'{macet[0]} pernah mulai diposting tapi hasilnya tidak tercatat. Cek dulu di TikTok/Instagram. Kalau sudah tayang, ubah statusnya di status.json jadi "tayang"; kalau belum, jadi "siap".')
     sisa = [i for i in urutan(st) if P.get(i, {}).get('status') != 'tayang']
     if not sisa:
+        if st.get('penulis') != 'gemini': raise SystemExit('Semua naskah sudah tayang. Minta Claude menulis misteri berikutnya.')
         if not gem: catat('Semua part sudah tayang. Isi secret GEMINI_API_KEY supaya cerita baru bisa ditulis.'); return keluar(aksi='tunggu', id='-')
         tgl0 = max(v['tanggal'] for v in P.values())
         if (kini() - datetime.date.fromisoformat(tgl0)).days < st['jeda_hari']: return keluar(aksi='tunggu', id='-')
@@ -44,7 +45,10 @@ def pilih():
     if tgl and lewat < st['jeda_hari'] - 1 and not paksa: catat(f'Belum jadwalnya: {idp} tayang {st["jeda_hari"] - lewat} hari lagi.'); return keluar(aksi='tunggu', id=idp)   # H-1: video disiapkan
     f = folder(idp) + '/episode.json'
     if not gem and (not os.path.exists(f) or baca(f)['shot']): catat(f'{idp} butuh suara. Isi secret GEMINI_API_KEY dulu.'); return keluar(aksi='tunggu', id=idp)
-    if not os.path.exists(f): import naskah; naskah.naskah_part(idp)
+    if not os.path.exists(f):
+        if st.get('penulis') != 'gemini': raise SystemExit(f'Naskah {idp} belum ada. Minta Claude menulisnya.')
+        import naskah; naskah.naskah_part(idp)
+    if len(sisa) == 3 and s != 'siap' and mode == 'normal': keluar(ingat='ya')
     keluar(aksi='buat_posting' if kunci and (lewat >= st['jeda_hari'] or paksa) and mode != 'buat_ulang' else 'buat', id=idp)
 def main():
     if sys.argv[1] == 'pilih': return pilih()

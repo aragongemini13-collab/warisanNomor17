@@ -2,7 +2,7 @@
 import datetime, json, os, shutil, subprocess, sys, tempfile, unittest.mock as M
 A = os.path.dirname(os.path.abspath(__file__)); D = tempfile.mkdtemp(); 
 for x in ('pipeline', 'cerita', 'mesin'): shutil.copytree(f'{A}/{x}', f'{D}/{x}')
-json.dump({'jeda_hari': 4, 'platform': ['tiktok'], 'cerita': ['warisan-17', 'musim-2'], 'part': {}}, open(D + '/status.json', 'w')); sys.path.insert(0, D + '/pipeline')
+json.dump({'jeda_hari': 4, 'platform': ['tiktok'], 'penulis': 'gemini', 'cerita': ['warisan-17', 'musim-2'], 'part': {}}, open(D + '/status.json', 'w')); sys.path.insert(0, D + '/pipeline')
 import jadwal, posting, naskah, gemini, requests
 hari = datetime.date(2026, 12, 24); jadwal.kini = lambda: hari; out = {}; jadwal.keluar = lambda **k: out.update(k)
 def pilih(**e):
@@ -34,7 +34,7 @@ for i in semua:
         elif h == 4: assert a[1] == i and a[0] in ('posting', 'buat_posting'), a; tandai('tayang', i); tgl.append(hari)
         else: assert a[0] == 'tunggu', (a, i, h)
 eq({(b - a).days for a, b in zip(tgl, tgl[1:])}, {4}); nomor = [json.load(open(f'{D}/cerita/{i}/episode.json'.replace('/' + i.split('/')[1] + '/', '/part-' + i.split('/')[1] + '/')))['part'] for i in semua]; eq(nomor, list(range(2, 21)))
-bocor = [p for p in minta if 'bagian 5' not in p and p.startswith('Tulis') and 'JANGAN dibocorkan' not in p]; eq(bocor, []); kr = [p for p in minta if p.startswith('Buat kerangka')]; eq((len(kr), 'TERLALU MUDAH' in kr[1]), (3, True)); km = [json.load(open(f'{D}/cerita/{m}/cerita.json')) for m in ('warisan-17', 'musim-2', 'musim-3', 'musim-4')]; eq((len({x['konsep'] for x in km}), len({x['jenis_kejutan'] for x in km})), (4, 4)); print('konsep berganti:', *[x['konsep'] for x in km], sep=' | '); print('jadwal OK: part 1 -', nomor[-1], tgl[0], '-', tgl[-1])
+bocor = [p for p in minta if 'bagian 5' not in p and p.startswith('Tulis') and 'JANGAN dibocorkan' not in p]; eq(bocor, []) if minta else None; kr = [p for p in minta if p.startswith('Buat kerangka')]; eq((len(kr), 'TERLALU MUDAH' in kr[1]), (3, True)); km = [json.load(open(f'{D}/cerita/{m}/cerita.json')) for m in ('warisan-17', 'musim-2', 'musim-3', 'musim-4')]; eq((len({x['konsep'] for x in km}), len({x['jenis_kejutan'] for x in km})), (4, 4)); print('konsep berganti:', *[x['konsep'] for x in km], sep=' | '); print('jadwal OK: part 1 -', nomor[-1], tgl[0], '-', tgl[-1])
 class R:
     def __init__(s, c, j): s.status_code, s.j, s.text = c, j, str(j)
     def json(s): return s.j

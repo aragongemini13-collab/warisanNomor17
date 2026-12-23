@@ -1,0 +1,282 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 7,
+ "judul": "Raka Pergi Tiap Malam",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  },
+  "suster": {
+   "nama": "Petugas",
+   "kulit": "#e0ab7c",
+   "baju": "#dff0f0",
+   "celana": "#7fb8b8",
+   "rambut": "panjang",
+   "warna_rambut": "#3a2430",
+   "gaya": "kemeja",
+   "suara": "Kore",
+   "arahan": "ramah dan ceria"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "jalan",
+   "waktu": "malam",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Tiap jam sebelas malam, abang gue menghilang."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "datar",
+     "pose": "diam",
+     "jalan": "kanan",
+     "lihat": "kanan"
+    }
+   ],
+   "musik": "tegang",
+   "kamera": "geser"
+  },
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Cari angin, Yu."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "senang",
+     "pose": "pinggang",
+     "keringat": true
+    },
+    {
+     "id": "bayu",
+     "emosi": "curiga",
+     "pose": "diam"
+    }
+   ],
+   "musik": "jenaka"
+  },
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "malam",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Cari angin, kok bawa amplop tebal?"
+    ]
+   ],
+   "aktor": [],
+   "musik": "tegang",
+   "sisip": {
+    "nama": "surat",
+    "teks": "AMPLOP"
+   },
+   "bunyi": "ting"
+  },
+  {
+   "lokasi": "jalan",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Malam itu, gue ikutin dia. Dari jauh. Sambil sembunyi di balik tiang listrik."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "curiga",
+     "pose": "kepal",
+     "jalan": "kanan",
+     "lihat": "kanan"
+    }
+   ],
+   "musik": "jenaka",
+   "kamera": "geser"
+  },
+  {
+   "lokasi": "rumah_sakit",
+   "waktu": "malam",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Dia belok kiri, terus masuk ke rumah sakit. Tempat Bapak dulu dirawat."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "sedih",
+     "pose": "diam",
+     "masuk": "kiri"
+    }
+   ],
+   "musik": "sendu"
+  },
+  {
+   "lokasi": "rumah_sakit",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "suster",
+     "Eh, Mas Raka! Tiga tahun nggak pernah absen, ya?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "suster",
+     "emosi": "senang",
+     "pose": "sodor"
+    },
+    {
+     "id": "raka",
+     "emosi": "senang",
+     "pose": "diam",
+     "keringat": true
+    }
+   ],
+   "musik": "jenaka"
+  },
+  {
+   "lokasi": "polos",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Tiga tahun? Bukannya dia cuma pulang pas Lebaran?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "tutup_muka"
+    }
+   ],
+   "musik": "tegang",
+   "opsi": {
+    "warna": "biru"
+   },
+   "efek": [
+    "kaget"
+   ]
+  },
+  {
+   "lokasi": "rumah_sakit",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Mbak, tolong. Jangan sampai adik saya tahu."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "curiga",
+     "pose": "pegang",
+     "bawa": "surat",
+     "teks": "AMPLOP"
+    },
+    {
+     "id": "suster",
+     "emosi": "sedih",
+     "pose": "diam"
+    }
+   ],
+   "musik": "hening",
+   "kamera": "miring"
+  },
+  {
+   "lokasi": "jalan",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Selama tiga tahun, dia ngapain di sana? Pacaran, kerja, atau ada yang dia tutupin? Tebak di komentar."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "pikir",
+     "emosi2": "tanya",
+     "ganti": 0.3
+    }
+   ],
+   "musik": "tegang",
+   "efek": [
+    "tanya"
+   ]
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "TIAP MALAM",
+   "DIA PERGI",
+   "KE SINI..."
+  ],
+  "warna": "biru",
+  "aktor": [
+   {
+    "id": "raka",
+    "emosi": "curiga",
+    "pose": "pegang",
+    "bawa": "surat",
+    "teks": "AMPLOP"
+   },
+   {
+    "id": "bayu",
+    "emosi": "kaget",
+    "pose": "diam"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "Tiap jam 11 malam Bang Raka menghilang sambil bawa amplop. Dia ngapain? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Tiap jam 11 malam Bang Raka menghilang sambil bawa amplop. Dia ngapain? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Kakakku Menghilang Tiap Jam 11 Malam | Part 7 #shorts",
+  "youtube": "Tiap jam 11 malam Bang Raka menghilang sambil bawa amplop. Dia ngapain?\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Bang Raka ngapain di sana? A. Pacaran B. Kerja C. Nutupin sesuatu 👇"
+}

@@ -1,0 +1,272 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 14,
+ "judul": "Raka Sudah Tahu",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  },
+  "galih": {
+   "nama": "Galih",
+   "kulit": "#c58656",
+   "baju": "#d98a4e",
+   "celana": "#4a4f6b",
+   "rambut": "sisir",
+   "warna_rambut": "#2b1f2a",
+   "gaya": "kemeja",
+   "suara": "Orus",
+   "arahan": "lembut, sopan, dan menahan haru"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Sejak kapan Abang tahu gue bukan anak Bapak?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "kaget",
+     "pose": "diam"
+    },
+    {
+     "id": "bayu",
+     "emosi": "menangis",
+     "pose": "pegang",
+     "bawa": "surat",
+     "teks": "KARTU KELUARGA"
+    }
+   ],
+   "musik": "hening"
+  },
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Sejak hari pertama. Gue yang gendong lo pulang."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "sedih",
+     "pose": "diam"
+    }
+   ],
+   "musik": "haru"
+  },
+  {
+   "lokasi": "halaman",
+   "waktu": "sore",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Waktu itu umurnya enam tahun. Dan dia nyimpen rahasia itu sendirian."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "sedih",
+     "pose": "pegang",
+     "bawa": "kotak"
+    }
+   ],
+   "musik": "haru",
+   "kamera": "mundur"
+  },
+  {
+   "lokasi": "polos",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Siapa pun yang bilang lo bukan adik gue, gue usir!"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "marah",
+     "pose": "tunjuk"
+    }
+   ],
+   "musik": "tegang",
+   "opsi": {
+    "warna": "merah",
+    "getar": true
+   }
+  },
+  {
+   "lokasi": "lorong",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Kami nggak sadar, Galih dengar semuanya dari balik pintu."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "galih",
+     "emosi": "menangis",
+     "pose": "tutup_muka"
+    }
+   ],
+   "musik": "sendu"
+  },
+  {
+   "lokasi": "kamar",
+   "waktu": "siang",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Paginya, kamar tamu sudah rapi. Tasnya hilang. Galih pergi tanpa pamit."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "kaget",
+     "pose": "diam"
+    },
+    {
+     "id": "bayu",
+     "emosi": "sedih",
+     "pose": "diam"
+    }
+   ],
+   "musik": "sendu"
+  },
+  {
+   "lokasi": "kamar",
+   "waktu": "siang",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Dia cuma ninggalin satu surat, sama setengah bungkus rengginang."
+    ]
+   ],
+   "aktor": [],
+   "musik": "sendu",
+   "sisip": {
+    "nama": "surat",
+    "teks": "UNTUK BAYU"
+   },
+   "bunyi": "ting"
+  },
+  {
+   "lokasi": "kamar",
+   "waktu": "siang",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Isinya cuma satu baris. Saya nggak pernah nyari warisan. Yang saya cari selama ini..."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "sedih",
+     "pose": "pegang",
+     "bawa": "surat",
+     "teks": "UNTUK BAYU",
+     "emosi2": "kaget",
+     "ganti": 0.7
+    }
+   ],
+   "musik": "tegang",
+   "kamera": "maju"
+  },
+  {
+   "lokasi": "jalan",
+   "waktu": "siang",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Kalian pasti tahu lanjutannya. Atau belum? Yang dia cari, apa?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "menangis",
+     "pose": "kepal",
+     "emosi2": "tanya",
+     "ganti": 0.5
+    }
+   ],
+   "musik": "tegang",
+   "efek": [
+    "tanya"
+   ]
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "GUE UDAH",
+   "TAHU SEJAK",
+   "HARI PERTAMA"
+  ],
+  "warna": "oranye",
+  "aktor": [
+   {
+    "id": "raka",
+    "emosi": "sedih",
+    "pose": "diam"
+   },
+   {
+    "id": "bayu",
+    "emosi": "menangis",
+    "pose": "pegang",
+    "bawa": "surat",
+    "teks": "KARTU KELUARGA"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "Raka tahu rahasia Bayu sejak umur enam tahun. Dan Galih pergi meninggalkan surat yang belum selesai. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Raka tahu rahasia Bayu sejak umur enam tahun. Dan Galih pergi meninggalkan surat yang belum selesai. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Kakakku Menyimpan Rahasia Ini Sejak Umur 6 Tahun | Part 14 #shorts",
+  "youtube": "Raka tahu rahasia Bayu sejak umur enam tahun. Dan Galih pergi meninggalkan surat yang belum selesai.\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Yang sebenarnya dicari Galih apa? Lanjutkan kalimat suratnya 👇"
+}

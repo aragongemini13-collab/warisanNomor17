@@ -1,0 +1,318 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 11,
+ "judul": "Anak Ketiga",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  },
+  "galih": {
+   "nama": "Galih",
+   "kulit": "#c58656",
+   "baju": "#d98a4e",
+   "celana": "#4a4f6b",
+   "rambut": "sisir",
+   "warna_rambut": "#2b1f2a",
+   "gaya": "kemeja",
+   "suara": "Orus",
+   "arahan": "lembut, sopan, dan menahan haru"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Orang ini belum pernah gue lihat seumur hidup. Tapi dia punya foto masa kecil gue."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "galih",
+     "emosi": "sedih",
+     "pose": "pegang",
+     "bawa": "foto_anak",
+     "masuk": "kiri"
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "diam"
+    }
+   ],
+   "musik": "tegang",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "galih",
+     "Permisi. Kamu Bayu, ya?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "galih",
+     "emosi": "sedih",
+     "pose": "diam"
+    }
+   ],
+   "musik": "hening",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Namanya Galih. Matanya merah. Kayak habis nangis, atau kurang tidur."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "galih",
+     "emosi": "sedih",
+     "pose": "pegang",
+     "bawa": "foto_anak"
+    },
+    {
+     "id": "bayu",
+     "emosi": "curiga",
+     "pose": "diam"
+    }
+   ],
+   "musik": "sendu",
+   "kamera": "geser",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "galih",
+     "Anak ketiga di foto ini, saya."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "galih",
+     "emosi": "datar",
+     "pose": "pegang",
+     "bawa": "foto_anak"
+    },
+    {
+     "id": "raka",
+     "emosi": "kaget",
+     "pose": "sodor",
+     "bawa": "kopi"
+    }
+   ],
+   "musik": "tegang",
+   "bunyi": "jatuh",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "polos",
+   "waktu": "siang",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Penipu! Pasti ngincar ruko!"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "marah",
+     "pose": "tunjuk"
+    }
+   ],
+   "musik": "tegang",
+   "opsi": {
+    "warna": "merah",
+    "getar": true
+   },
+   "efek": [
+    "kaget"
+   ]
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Anehnya, Galih nggak nanya soal ruko. Nggak nanya soal uang. Dia cuma ngelihatin gue lama, terus nanya satu hal."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "galih",
+     "emosi": "senang",
+     "pose": "pegang"
+    },
+    {
+     "id": "bayu",
+     "emosi": "tanya",
+     "pose": "pikir"
+    }
+   ],
+   "musik": "sendu",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "galih",
+     "Kamu udah makan?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "galih",
+     "emosi": "senang",
+     "pose": "sodor",
+     "bawa": "rengginang"
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "diam"
+    }
+   ],
+   "musik": "haru",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Jangan percaya, Yu. Orang baik yang datang tiba-tiba, biasanya ada maunya."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "curiga",
+     "pose": "tunjuk",
+     "keringat": true
+    },
+    {
+     "id": "bayu",
+     "emosi": "datar",
+     "pose": "diam"
+    }
+   ],
+   "musik": "jenaka",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Menurut kalian, Galih itu siapa? Anak rahasia Bapak, penipu, atau orang lain?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "tanya",
+     "pose": "pegang",
+     "bawa": "foto_anak"
+    }
+   ],
+   "musik": "tegang",
+   "efek": [
+    "tanya"
+   ],
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "DIA PUNYA",
+   "FOTO MASA",
+   "KECIL GUE"
+  ],
+  "warna": "hijau",
+  "aktor": [
+   {
+    "id": "galih",
+    "emosi": "sedih",
+    "pose": "pegang",
+    "bawa": "foto_anak"
+   },
+   {
+    "id": "bayu",
+    "emosi": "kaget",
+    "pose": "diam"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "Orang asing datang bawa foto masa kecil Bayu, dan dia mengaku anak ketiga. Percaya nggak? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Orang asing datang bawa foto masa kecil Bayu, dan dia mengaku anak ketiga. Percaya nggak? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Orang Asing Ini Punya Foto Masa Kecilku | Part 11 #shorts",
+  "youtube": "Orang asing datang bawa foto masa kecil Bayu, dan dia mengaku anak ketiga. Percaya nggak?\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Galih itu siapa? A. Anak rahasia Bapak B. Penipu C. Orang lain 👇"
+}

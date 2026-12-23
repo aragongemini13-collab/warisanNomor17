@@ -20,3 +20,5 @@ Actions > Warisan Otomatis > Run workflow: `cek` = lihat akun Zernio, `uji` = te
 Mengubah jadwal: ganti `jeda_hari` di `status.json`. Uji lokal: `python3 uji.py`.
 
 Tiap misteri selesai, konsep dan jenis kejutannya berganti (daftar `KONSEP` dan `KEJUTAN` di `pipeline/naskah.py`). Kerangka baru diuji dulu: kalau jawabannya tertebak dari Part 1-4, ditulis ulang sampai 3 kali.
+
+Naskah ditulis Claude (`"penulis": "claude"` di `status.json`); Gemini hanya mengisi suara. Part 1-15 sudah ada. Saat sisa 3 part, repo membuat Issue pengingat. Ganti ke `"gemini"` kalau mau Gemini yang menulis.

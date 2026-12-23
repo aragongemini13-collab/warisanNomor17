@@ -51,6 +51,17 @@
    "kacamata": "bulat",
    "suara": "Charon",
    "arahan": "berat, tenang, dan serius"
+  },
+  "suster": {
+   "nama": "Petugas",
+   "kulit": "#e0ab7c",
+   "baju": "#dff0f0",
+   "celana": "#7fb8b8",
+   "rambut": "panjang",
+   "warna_rambut": "#3a2430",
+   "gaya": "kemeja",
+   "suara": "Kore",
+   "arahan": "ramah dan ceria"
   }
  },
  "premis": "Kunci kedua bernomor 18 jatuh dari kaleng Bapak. Begitu melihat angkanya, Raka pucat dan minta kunci itu dibuang.",

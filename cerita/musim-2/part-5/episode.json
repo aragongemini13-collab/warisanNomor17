@@ -1,0 +1,294 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 10,
+ "judul": "Isi Lemari Delapan Belas",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "kios",
+   "waktu": "sore",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Gue buka lemarinya. Isinya cuma kertas. Ratusan lembar."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "sedih",
+     "pose": "tutup_muka"
+    },
+    {
+     "id": "bayu",
+     "emosi": "datar",
+     "pose": "pegang",
+     "bawa": "kotak",
+     "emosi2": "kaget",
+     "ganti": 0.6
+    }
+   ],
+   "musik": "tegang",
+   "bunyi": "pintu"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "sore",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Kuitansi rumah sakit. Nama pasiennya, Bapak. Yang bayar, Raka."
+    ]
+   ],
+   "aktor": [],
+   "musik": "hening",
+   "sisip": {
+    "nama": "surat",
+    "teks": "LUNAS: RAKA"
+   },
+   "bunyi": "ting"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Gue nggak bisa ngerawat Bapak kayak lo. Gue cuma bisa nyari duit."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "menangis",
+     "pose": "diam"
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "diam"
+    }
+   ],
+   "musik": "haru"
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Lima miliar itu bukan habis buat gaya. Sebagian besar buat nutup utang rumah sakit."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "tertawa",
+     "pose": "angkat",
+     "emosi2": "sedih",
+     "ganti": 0.4
+    }
+   ],
+   "musik": "sendu",
+   "efek": [
+    "uang"
+   ],
+   "opsi": {
+    "papan": "KAFE RAKA"
+   }
+  },
+  {
+   "lokasi": "jalan",
+   "waktu": "malam",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Pulang cuma pas Lebaran? Karena hari lainnya, dia kerja. Siang dan malam."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "datar",
+     "pose": "diam",
+     "jalan": "kanan",
+     "lihat": "kanan"
+    }
+   ],
+   "musik": "haru",
+   "kamera": "geser"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "sore",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Terus, gue nemu lembar kedua surat Bapak."
+    ]
+   ],
+   "aktor": [],
+   "musik": "haru",
+   "sisip": {
+    "nama": "surat",
+    "teks": "LEMBAR KEDUA"
+   }
+  },
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "sore",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Raka selalu minta uang. Bapak baru tahu, uang itu ternyata buat Bapak."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bapak",
+     "emosi": "tua",
+     "pose": "pinggang"
+    }
+   ],
+   "musik": "haru",
+   "kamera": "mundur"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Maafin gue, Bang."
+    ],
+    [
+     "raka",
+     "Tapi sewanya tetap rengginang, kan?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "menangis",
+     "pose": "diam",
+     "emosi2": "tertawa",
+     "ganti": 0.6
+    },
+    {
+     "id": "bayu",
+     "emosi": "menangis",
+     "pose": "diam"
+    }
+   ],
+   "musik": "haru"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "malam",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Di dasar lemari, ada satu foto lama. Bapak, sama tiga anak kecil."
+    ]
+   ],
+   "aktor": [],
+   "musik": "tegang",
+   "sisip": {
+    "nama": "foto_anak"
+   },
+   "bunyi": "sting",
+   "kamera": "miring"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Padahal kami cuma berdua. Terus, anak ketiga ini siapa?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "kaget",
+     "pose": "diam"
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "pegang",
+     "bawa": "foto_anak"
+    }
+   ],
+   "musik": "tegang",
+   "efek": [
+    "tanya"
+   ]
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "KITA SALAH",
+   "MENILAI DIA"
+  ],
+  "warna": "oranye",
+  "aktor": [
+   {
+    "id": "raka",
+    "emosi": "menangis",
+    "pose": "diam"
+   },
+   {
+    "id": "bayu",
+    "emosi": "sedih",
+    "pose": "pegang",
+    "bawa": "surat",
+    "teks": "KUITANSI"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "Siapa di sini yang dari Part 1 benci Bang Raka? Tonton ini dulu. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Siapa di sini yang dari Part 1 benci Bang Raka? Tonton ini dulu. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Ternyata Selama Ini Kita Salah Menilai Dia | Part 10 #shorts",
+  "youtube": "Siapa di sini yang dari Part 1 benci Bang Raka? Tonton ini dulu.\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Jujur, siapa yang dari Part 1 benci Bang Raka? Dan anak ketiga di foto itu siapa? 👇"
+}

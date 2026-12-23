@@ -1,0 +1,285 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 12,
+ "judul": "Dia Tahu Terlalu Banyak",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  },
+  "galih": {
+   "nama": "Galih",
+   "kulit": "#c58656",
+   "baju": "#d98a4e",
+   "celana": "#4a4f6b",
+   "rambut": "sisir",
+   "warna_rambut": "#2b1f2a",
+   "gaya": "kemeja",
+   "suara": "Orus",
+   "arahan": "lembut, sopan, dan menahan haru"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "ruang_makan",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Galih tahu bekas luka gue. Padahal lukanya ketutup baju."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "diam",
+     "keringat": true
+    }
+   ],
+   "musik": "tegang"
+  },
+  {
+   "lokasi": "ruang_makan",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "galih",
+     "Di pundak kiri. Kena setrika. Waktu itu kamu belum bisa jalan."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "galih",
+     "emosi": "sedih",
+     "pose": "tunjuk"
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "tutup_muka"
+    }
+   ],
+   "musik": "hening"
+  },
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Yu, kunci semua lemari. Hitung semua sendok!"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "curiga",
+     "pose": "kepal",
+     "keringat": true
+    },
+    {
+     "id": "bayu",
+     "emosi": "datar",
+     "pose": "diam"
+    }
+   ],
+   "musik": "jenaka",
+   "efek": [
+    "haha"
+   ]
+  },
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Bang Raka jagain rumah semalaman. Senjatanya cuma kaleng biskuit."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "marah",
+     "pose": "pegang",
+     "bawa": "kaleng"
+    }
+   ],
+   "musik": "jenaka",
+   "kamera": "geser"
+  },
+  {
+   "lokasi": "lorong",
+   "waktu": "malam",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Jam dua pagi, gue dengar suara dari kamar tamu."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "curiga",
+     "pose": "diam",
+     "jalan": "kanan",
+     "lihat": "kanan"
+    }
+   ],
+   "musik": "tegang",
+   "bunyi": "pintu",
+   "kamera": "geser"
+  },
+  {
+   "lokasi": "kamar",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Galih lagi nyanyi pelan. Lagu yang sama, yang selalu muncul di mimpi gue."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "galih",
+     "emosi": "menangis",
+     "pose": "pegang",
+     "bawa": "foto_anak"
+    }
+   ],
+   "musik": "haru"
+  },
+  {
+   "lokasi": "polos",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Lagu itu nggak pernah gue ceritain ke siapa pun."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "tutup_muka"
+    }
+   ],
+   "musik": "tegang",
+   "opsi": {
+    "warna": "biru"
+   },
+   "efek": [
+    "kaget"
+   ]
+  },
+  {
+   "lokasi": "kamar",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Dia harus pergi, Yu. Besok."
+    ],
+    [
+     "narasi",
+     "Suaranya gemetar. Bang Raka bukan marah. Dia takut."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "sedih",
+     "pose": "pinggang",
+     "keringat": true
+    },
+    {
+     "id": "bayu",
+     "emosi": "curiga",
+     "pose": "diam"
+    }
+   ],
+   "musik": "tegang",
+   "kamera": "miring"
+  },
+  {
+   "lokasi": "kamar",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Bang Raka takut kehilangan ruko, atau takut gue tahu sesuatu? Tebak di komentar."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "tanya",
+     "pose": "pikir"
+    }
+   ],
+   "musik": "tegang",
+   "efek": [
+    "tanya"
+   ]
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "DIA TAHU",
+   "RAHASIA DI",
+   "TUBUH GUE"
+  ],
+  "warna": "merah",
+  "aktor": [
+   {
+    "id": "galih",
+    "emosi": "datar",
+    "pose": "tunjuk"
+   },
+   {
+    "id": "bayu",
+    "emosi": "kaget",
+    "pose": "tutup_muka"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "Galih tahu bekas luka yang nggak pernah kelihatan. Dan Bang Raka mendadak ketakutan. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Galih tahu bekas luka yang nggak pernah kelihatan. Dan Bang Raka mendadak ketakutan. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Dia Tahu Bekas Luka yang Nggak Pernah Kutunjukkan | Part 12 #shorts",
+  "youtube": "Galih tahu bekas luka yang nggak pernah kelihatan. Dan Bang Raka mendadak ketakutan.\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Bang Raka takut kehilangan ruko, atau takut Bayu tahu sesuatu? 👇"
+}

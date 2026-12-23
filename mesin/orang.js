@@ -1,6 +1,7 @@
 // Tokoh. CAST diisi dari episode.json: {id:{kulit,baju,celana,rambut,warna_rambut,kacamata,gaya,kumis,sandal}}
 let CAST={};
-const DASAR={bapak:{kulit:"#bd8157",baju:"#e9d9ad",celana:"#7a5a48",rambut:"peci",gaya:"kemeja",kumis:true}};
+const DASAR={bapak:{kulit:"#bd8157",baju:"#e9d9ad",celana:"#7a5a48",rambut:"peci",gaya:"kemeja",kumis:true},
+ raka_kecil:{kulit:"#d79a68",baju:"#d9503f",rambut:"klimis",warna_rambut:"#1f1a2b"},bayu_kecil:{kulit:"#c98a5b",baju:"#5fa08c",rambut:"acak"},anak3:{kulit:"#c58656",baju:"#d98a4e",rambut:"sisir",warna_rambut:"#2b1f2a"}};
 const RB={acak:c=>pa("M-66 -312 C-84 -350 -66 -388 -40 -392 L-46 -412 L-18 -399 L-8 -424 L10 -401 L36 -416 L38 -393 C68 -386 78 -350 65 -312 L54 -342 L38 -350 L26 -338 L8 -354 L-10 -338 L-26 -352 L-44 -336z",c),
  klimis:c=>{pa("M-65 -308 C-76 -360 -54 -406 4 -406 C62 -406 76 -360 65 -308 L58 -336 C40 -362 0 -350 -40 -364 L-58 -334z",c);pa("M-38 -380 Q0 -396 42 -378",0,5,"#7d7597")},
  sisir:c=>pa("M-65 -300 C-76 -350 -50 -398 0 -398 C50 -398 76 -350 65 -300 L55 -338 C20 -366 -10 -340 -52 -346z",c),

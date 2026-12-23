@@ -1,0 +1,296 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 8,
+ "judul": "Tagihan Atas Nama Raka",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "kafe",
+   "waktu": "sore",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Tiga miliar. Itu utang abang gue."
+    ]
+   ],
+   "aktor": [],
+   "musik": "tegang",
+   "sisip": {
+    "nama": "tagihan",
+    "teks": "A.N. RAKA"
+   },
+   "bunyi": "sting",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "sore",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Tagihannya gue temuin di laci kafe. Di bawah tumpukan kopi sachet."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "pegang",
+     "bawa": "tagihan",
+     "teks": "A.N. RAKA"
+    }
+   ],
+   "musik": "tegang",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Abang judi, ya?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "kaget",
+     "pose": "diam"
+    },
+    {
+     "id": "bayu",
+     "emosi": "marah",
+     "pose": "pegang",
+     "bawa": "tagihan",
+     "teks": "A.N. RAKA"
+    }
+   ],
+   "musik": "hening",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Iya. Gue judi. Puas lo?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "marah",
+     "pose": "pinggang"
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "diam"
+    }
+   ],
+   "musik": "tegang",
+   "kamera": "miring",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "polos",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Dia ngaku. Cepat banget. Kayak udah nyiapin jawabannya dari lama."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "curiga",
+     "pose": "pikir"
+    }
+   ],
+   "musik": "tegang",
+   "opsi": {
+    "warna": "biru"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "bayu",
+     "Bapak banting tulang tiga puluh tahun, Bang!"
+    ],
+    [
+     "raka",
+     "Makanya, lo jangan jadi kayak gue."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "sedih",
+     "pose": "diam"
+    },
+    {
+     "id": "bayu",
+     "emosi": "marah",
+     "pose": "tunjuk"
+    }
+   ],
+   "musik": "sendu",
+   "efek": [
+    "petir"
+   ],
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "jalan",
+   "waktu": "malam",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Dia pergi hujan-hujanan. Harusnya gue ngerasa menang. Kok rasanya malah sesak?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "menangis",
+     "pose": "diam",
+     "jalan": "kanan",
+     "lihat": "kanan"
+    }
+   ],
+   "musik": "haru",
+   "efek": [
+    "hujan"
+   ],
+   "kamera": "geser"
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "malam",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Terus gue lihat lagi tagihannya. Dibayar tiap tanggal lima. Tiga tahun. Nggak pernah telat."
+    ]
+   ],
+   "aktor": [],
+   "musik": "tegang",
+   "sisip": {
+    "nama": "tagihan",
+    "teks": "TANGGAL 5"
+   },
+   "bunyi": "ting",
+   "kamera": "miring",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Sejak kapan utang judi dicicil serapi ini? Menurut kalian, ini utang apa?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "pegang",
+     "bawa": "tagihan",
+     "teks": "A.N. RAKA",
+     "emosi2": "tanya",
+     "ganti": 0.4
+    }
+   ],
+   "musik": "tegang",
+   "efek": [
+    "tanya"
+   ],
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "UTANG RAKA",
+   "3 MILIAR!"
+  ],
+  "warna": "merah",
+  "aktor": [
+   {
+    "id": "raka",
+    "emosi": "marah",
+    "pose": "pinggang"
+   },
+   {
+    "id": "bayu",
+    "emosi": "kaget",
+    "pose": "pegang",
+    "bawa": "tagihan",
+    "teks": "A.N. RAKA"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "Bang Raka ngaku utang 3 miliar karena judi. Tapi ada yang aneh sama tanggalnya. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Bang Raka ngaku utang 3 miliar karena judi. Tapi ada yang aneh sama tanggalnya. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Kakakku Punya Utang 3 Miliar | Part 8 #shorts",
+  "youtube": "Bang Raka ngaku utang 3 miliar karena judi. Tapi ada yang aneh sama tanggalnya.\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Ini sebenarnya utang apa? Yang teliti pasti lihat petunjuknya 👇"
+}

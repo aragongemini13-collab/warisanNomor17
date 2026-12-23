@@ -1,0 +1,259 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 13,
+ "judul": "Nama yang Hilang",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  },
+  "ratna": {
+   "nama": "Bu Ratna",
+   "kulit": "#d6a077",
+   "baju": "#8a6fb0",
+   "celana": "#8a6fb0",
+   "rambut": "hijab",
+   "warna_rambut": "#d9764a",
+   "gaya": "gamis",
+   "suara": "Gacrux",
+   "arahan": "lembut seperti ibu-ibu, sedikit berbisik"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "malam",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Di kartu keluarga ini, anak Bapak cuma satu."
+    ]
+   ],
+   "aktor": [],
+   "musik": "tegang",
+   "sisip": {
+    "nama": "surat",
+    "teks": "KARTU KELUARGA"
+   },
+   "bunyi": "sting"
+  },
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Awalnya, gue cuma mau buktiin Galih itu penipu. Gue bongkar semua dokumen lama."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "marah",
+     "pose": "pegang",
+     "bawa": "kotak"
+    }
+   ],
+   "musik": "jenaka"
+  },
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Nama Galih nggak ada. Gue senyum. Berarti dia bohong."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "senang",
+     "pose": "pegang",
+     "bawa": "surat",
+     "teks": "KARTU KELUARGA"
+    }
+   ],
+   "musik": "jenaka"
+  },
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Terus gue baca lagi. Pelan-pelan. Anak pertama, Raka. Anak kedua... kosong."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "datar",
+     "pose": "pegang",
+     "bawa": "surat",
+     "teks": "KARTU KELUARGA",
+     "emosi2": "kaget",
+     "ganti": 0.7
+    }
+   ],
+   "musik": "hening",
+   "kamera": "miring"
+  },
+  {
+   "lokasi": "polos",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Nama gue juga nggak ada."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "diam"
+    }
+   ],
+   "musik": "tegang",
+   "opsi": {
+    "warna": "merah"
+   },
+   "efek": [
+    "kaget",
+    "petir"
+   ],
+   "bunyi": "petir"
+  },
+  {
+   "lokasi": "pasar",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Bu Ratna, ini salah cetak, kan?"
+    ],
+    [
+     "ratna",
+     "Tanya abangmu, Nak."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "ratna",
+     "emosi": "sedih",
+     "pose": "pegang"
+    },
+    {
+     "id": "bayu",
+     "emosi": "sedih",
+     "pose": "pegang",
+     "bawa": "surat",
+     "teks": "KARTU KELUARGA"
+    }
+   ],
+   "musik": "sendu"
+  },
+  {
+   "lokasi": "jalan",
+   "waktu": "sore",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Dua puluh lima tahun gue manggil dia Bapak. Terus, gue ini siapa?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "menangis",
+     "pose": "diam",
+     "jalan": "kanan",
+     "lihat": "depan"
+    }
+   ],
+   "musik": "haru",
+   "efek": [
+    "hujan"
+   ],
+   "kamera": "geser"
+  },
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Yang penipu di rumah ini siapa? Galih, Bang Raka, atau malah gue sendiri? Tulis tebakan kalian."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "sedih",
+     "pose": "pegang",
+     "bawa": "foto_anak",
+     "emosi2": "tanya",
+     "ganti": 0.4
+    }
+   ],
+   "musik": "tegang",
+   "efek": [
+    "tanya"
+   ]
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "NAMA GUE",
+   "NGGAK ADA",
+   "DI SINI"
+  ],
+  "warna": "biru",
+  "aktor": [
+   {
+    "id": "bayu",
+    "emosi": "kaget",
+    "pose": "pegang",
+    "bawa": "surat",
+    "teks": "KARTU KELUARGA"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "Bayu mau membuktikan Galih penipu. Tapi di kartu keluarga itu, nama Bayu juga nggak ada. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Bayu mau membuktikan Galih penipu. Tapi di kartu keluarga itu, nama Bayu juga nggak ada. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Namaku Nggak Ada di Kartu Keluarga | Part 13 #shorts",
+  "youtube": "Bayu mau membuktikan Galih penipu. Tapi di kartu keluarga itu, nama Bayu juga nggak ada.\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Siapa sebenarnya Bayu? Tulis teori kalian 👇"
+}

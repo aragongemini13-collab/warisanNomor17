@@ -81,6 +81,9 @@ jobs:
           [ $kode = 0 ] || exit $kode
           python3 pipeline/jadwal.py tayang "$ID" hasil.json; simpan "tayang"
           if [ -f hasil.json.sebagian ]; then cat hasil.json.sebagian; exit 1; fi
+      - name: Ingatkan kalau naskah hampir habis
+        if: steps.p.outputs.ingat == 'ya'
+        run: gh issue create --title "Naskah tinggal 3 part" --body "Minta Claude menulis misteri berikutnya di repo ini supaya serinya tidak terputus."
       - name: Laporkan kalau gagal
         if: failure()
         run: gh issue create --title "Warisan Otomatis gagal ($(date +%F)) ${{ steps.p.outputs.id }}" --body "Lihat ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

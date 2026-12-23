@@ -91,7 +91,9 @@
     {
      "id": "raka",
      "emosi": "sedih",
-     "pose": "kepal"
+     "pose": "pegang",
+     "bawa": "surat",
+     "teks": "RS"
     },
     {
      "id": "bayu",

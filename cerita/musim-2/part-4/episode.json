@@ -1,0 +1,298 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 9,
+ "judul": "Jangan Dibuka",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  },
+  "ratna": {
+   "nama": "Bu Ratna",
+   "kulit": "#d6a077",
+   "baju": "#8a6fb0",
+   "celana": "#8a6fb0",
+   "rambut": "hijab",
+   "warna_rambut": "#d9764a",
+   "gaya": "gamis",
+   "suara": "Gacrux",
+   "arahan": "lembut seperti ibu-ibu, sedikit berbisik"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "warung",
+   "waktu": "sore",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Lemari nomor delapan belas itu ada. Dan tempatnya bikin gue merinding."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "pegang",
+     "pos": "kiri",
+     "bawa": "kunci",
+     "teks": "18"
+    }
+   ],
+   "musik": "tegang",
+   "kamera": "mundur"
+  },
+  {
+   "lokasi": "warung",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "ratna",
+     "Ini warung pertama Bapakmu. Sebelum dia punya apa-apa."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "ratna",
+     "emosi": "sedih",
+     "pose": "pegang"
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "diam"
+    }
+   ],
+   "musik": "haru"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "sore",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Pintunya bunyi. Di dalam gelap, dan debunya setebal gengsi Bang Raka."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "datar",
+     "pose": "tutup_muka",
+     "masuk": "kanan"
+    }
+   ],
+   "musik": "jenaka",
+   "opsi": {
+    "gelap": true
+   },
+   "efek": [
+    "debu"
+   ],
+   "bunyi": "pintu"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "sore",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Di pojok, ada lemari kecil. Berdebu. Gemboknya nomor delapan belas."
+    ]
+   ],
+   "aktor": [],
+   "musik": "tegang",
+   "opsi": {
+    "gelap": true
+   },
+   "sisip": {
+    "nama": "gembok"
+   }
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "sore",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Tangan gue gemetar. Kuncinya masuk. Tinggal diputar."
+    ]
+   ],
+   "aktor": [],
+   "musik": "hening",
+   "opsi": {
+    "gelap": true
+   },
+   "sisip": {
+    "nama": "kunci",
+    "teks": "18"
+   },
+   "kamera": "miring"
+  },
+  {
+   "lokasi": "polos",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Yu! Jangan dibuka!"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "kaget",
+     "pose": "raih",
+     "masuk": "kiri",
+     "keringat": true
+    }
+   ],
+   "musik": "tegang",
+   "opsi": {
+    "warna": "merah",
+    "getar": true
+   },
+   "efek": [
+    "kaget"
+   ]
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "sore",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Bang Raka lari dari ujung pasar. Napasnya habis. Gengsinya juga."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "sedih",
+     "pose": "diam",
+     "keringat": true
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "pegang",
+     "bawa": "kunci",
+     "teks": "18"
+    }
+   ],
+   "musik": "sendu",
+   "opsi": {
+    "gelap": true
+   }
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Gue lebih baik lo benci, Yu, daripada lo tahu."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "menangis",
+     "pose": "kepal"
+    }
+   ],
+   "musik": "haru",
+   "opsi": {
+    "gelap": true
+   },
+   "kamera": "maju"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Kalau kalian jadi gue, dibuka atau nggak? Tebakan terakhir. Isinya apa?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "sedih",
+     "pose": "pegang",
+     "emosi2": "tanya",
+     "ganti": 0.4,
+     "bawa": "kunci",
+     "teks": "18"
+    }
+   ],
+   "musik": "tegang",
+   "opsi": {
+    "gelap": true
+   },
+   "efek": [
+    "tanya"
+   ]
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "GUE LEBIH",
+   "BAIK LO BENCI",
+   "DARIPADA TAHU"
+  ],
+  "warna": "biru",
+  "aktor": [
+   {
+    "id": "raka",
+    "emosi": "menangis",
+    "pose": "kepal"
+   },
+   {
+    "id": "bayu",
+    "emosi": "kaget",
+    "pose": "pegang",
+    "bawa": "kunci",
+    "teks": "18"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "\"Gue lebih baik lo benci daripada lo tahu.\" Kalian bakal buka lemarinya atau nggak? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "\"Gue lebih baik lo benci daripada lo tahu.\" Kalian bakal buka lemarinya atau nggak? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Dia Memohon Supaya Lemari Ini Nggak Dibuka | Part 9 #shorts",
+  "youtube": "\"Gue lebih baik lo benci daripada lo tahu.\" Kalian bakal buka lemarinya atau nggak?\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Tebakan terakhir: isi lemari nomor 18 apa? Dibuka atau jangan? 👇"
+}

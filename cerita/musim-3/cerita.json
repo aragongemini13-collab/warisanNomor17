@@ -1,0 +1,84 @@
+{
+ "seri": "Warisan Nomor 17",
+ "slug": "musim-3",
+ "mulai_part": 11,
+ "jumlah_part": 5,
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  },
+  "ratna": {
+   "nama": "Bu Ratna",
+   "kulit": "#d6a077",
+   "baju": "#8a6fb0",
+   "celana": "#8a6fb0",
+   "rambut": "hijab",
+   "warna_rambut": "#d9764a",
+   "gaya": "gamis",
+   "suara": "Gacrux",
+   "arahan": "lembut seperti ibu-ibu, sedikit berbisik"
+  },
+  "pengacara": {
+   "nama": "Pengacara",
+   "kulit": "#e0ab7c",
+   "baju": "#3f4b63",
+   "celana": "#333c52",
+   "rambut": "sisir",
+   "warna_rambut": "#6d6670",
+   "gaya": "jas",
+   "kacamata": "bulat",
+   "suara": "Charon",
+   "arahan": "berat, tenang, dan serius"
+  },
+  "suster": {
+   "nama": "Petugas",
+   "kulit": "#e0ab7c",
+   "baju": "#dff0f0",
+   "celana": "#7fb8b8",
+   "rambut": "panjang",
+   "warna_rambut": "#3a2430",
+   "gaya": "kemeja",
+   "suara": "Kore",
+   "arahan": "ramah dan ceria"
+  },
+  "galih": {
+   "nama": "Galih",
+   "kulit": "#c58656",
+   "baju": "#d98a4e",
+   "celana": "#4a4f6b",
+   "rambut": "sisir",
+   "warna_rambut": "#2b1f2a",
+   "gaya": "kemeja",
+   "suara": "Orus",
+   "arahan": "lembut, sopan, dan menahan haru"
+  }
+ },
+ "konsep": "orang asing datang",
+ "jenis_kejutan": "hadiahnya bukan barang melainkan orang",
+ "premis": "Galih datang membawa foto tiga anak yang sama dan mengaku anak ketiga.",
+ "rahasia": "Galih bukan anak Bapak dan bukan penipu. Dia kakak kandung Bayu. Orang tua mereka sahabat Bapak; setelah mereka meninggal, Galih dibawa neneknya dan Bayu diangkat Bapak. Raka tahu sejak umur enam tahun dan menyimpannya karena takut kehilangan Bayu.",
+ "ringkasan_akhir": "Bayu ternyata anak angkat Bapak; Galih adalah kakak kandungnya. Raka tahu sejak kecil dan tetap menganggap Bayu adiknya. Galih ikut mengurus kafe, sekarang bernama KAFE BERTIGA.",
+ "misteri_berikut": "HP Bapak yang mati setahun tiba-tiba menerima pesan dari nomor Bapak sendiri."
+}

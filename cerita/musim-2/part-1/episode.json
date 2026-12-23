@@ -1,0 +1,306 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 6,
+ "judul": "Kunci Kedua",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Bang Raka nggak takut apa pun. Kecuali satu kunci ini."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "kaget",
+     "pose": "tutup_muka"
+    },
+    {
+     "id": "bayu",
+     "emosi": "datar",
+     "pose": "pegang",
+     "bawa": "kunci",
+     "teks": "18"
+    }
+   ],
+   "musik": "tegang",
+   "efek": [
+    "kaget"
+   ],
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Pagi itu, gue tunjukin kunci nomor delapan belas. Gelas di tangannya langsung jatuh."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "senang",
+     "pose": "sodor",
+     "bawa": "kopi",
+     "emosi2": "kaget",
+     "ganti": 0.6
+    },
+    {
+     "id": "bayu",
+     "emosi": "datar",
+     "pose": "pegang",
+     "bawa": "kunci",
+     "teks": "18"
+    }
+   ],
+   "musik": "hening",
+   "bunyi": "jatuh",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Buang, Yu. Buang sekarang juga."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "curiga",
+     "pose": "tunjuk"
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "diam"
+    }
+   ],
+   "musik": "tegang",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "bayu",
+     "Abang tahu ini kunci apa?"
+    ],
+    [
+     "raka",
+     "Nggak. Gue nggak tahu apa-apa."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "datar",
+     "pose": "pinggang",
+     "keringat": true
+    },
+    {
+     "id": "bayu",
+     "emosi": "tanya",
+     "pose": "pegang",
+     "bawa": "kunci",
+     "teks": "18"
+    }
+   ],
+   "musik": "jenaka",
+   "kamera": "geser",
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   }
+  },
+  {
+   "lokasi": "polos",
+   "waktu": "siang",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Bang Raka jago pamer. Tapi bohong? Nilainya nol."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "senang",
+     "pose": "pinggang",
+     "keringat": true
+    }
+   ],
+   "musik": "jenaka",
+   "opsi": {
+    "warna": "oranye"
+   },
+   "efek": [
+    "haha"
+   ]
+  },
+  {
+   "lokasi": "kamar",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Malamnya, kunci itu gue taruh di bawah bantal. Pas gue bangun, kuncinya hilang."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "datar",
+     "pose": "diam",
+     "emosi2": "kaget",
+     "ganti": 0.65
+    }
+   ],
+   "musik": "tegang"
+  },
+  {
+   "lokasi": "lorong",
+   "waktu": "malam",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Ada suara dari dapur. Gue ngintip pelan-pelan."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "curiga",
+     "pose": "diam",
+     "jalan": "kanan",
+     "lihat": "kanan"
+    }
+   ],
+   "musik": "tegang",
+   "kamera": "geser",
+   "bunyi": "pintu"
+  },
+  {
+   "lokasi": "ruang_makan",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Di sana, Bang Raka lagi meluk kunci itu. Sambil nangis."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "menangis",
+     "pose": "pegang",
+     "bawa": "kunci",
+     "teks": "18"
+    }
+   ],
+   "musik": "haru"
+  },
+  {
+   "lokasi": "ruang_makan",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Kenapa dia takut, tapi juga nangis? Menurut kalian, Bang Raka nyembunyiin apa?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "pikir",
+     "emosi2": "tanya",
+     "ganti": 0.3
+    }
+   ],
+   "musik": "tegang",
+   "efek": [
+    "tanya"
+   ],
+   "kamera": "miring"
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "KENAPA DIA",
+   "TAKUT SAMA",
+   "KUNCI INI?"
+  ],
+  "warna": "merah",
+  "aktor": [
+   {
+    "id": "raka",
+    "emosi": "kaget",
+    "pose": "tutup_muka"
+   },
+   {
+    "id": "bayu",
+    "emosi": "datar",
+    "pose": "pegang",
+    "bawa": "kunci",
+    "teks": "18"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "Bang Raka nggak takut apa pun, kecuali kunci nomor 18. Kenapa dia sampai nangis? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Bang Raka nggak takut apa pun, kecuali kunci nomor 18. Kenapa dia sampai nangis? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Dia Nangis Sambil Memeluk Kunci Ini | Part 6 #shorts",
+  "youtube": "Bang Raka nggak takut apa pun, kecuali kunci nomor 18. Kenapa dia sampai nangis?\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Bang Raka nyembunyiin apa? A. Utang B. Kejahatan C. Rahasia Bapak 👇"
+}
