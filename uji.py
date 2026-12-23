@@ -2,7 +2,7 @@
 import datetime, json, os, shutil, subprocess, sys, tempfile, unittest.mock as M
 A = os.path.dirname(os.path.abspath(__file__)); D = tempfile.mkdtemp(); 
 for x in ('pipeline', 'cerita', 'mesin'): shutil.copytree(f'{A}/{x}', f'{D}/{x}')
-json.dump({'jeda_hari': 4, 'cerita': ['warisan-17'], 'part': {}}, open(D + '/status.json', 'w')); sys.path.insert(0, D + '/pipeline')
+json.dump({'jeda_hari': 4, 'platform': ['tiktok'], 'cerita': ['warisan-17'], 'part': {}}, open(D + '/status.json', 'w')); sys.path.insert(0, D + '/pipeline')
 import jadwal, posting, naskah, gemini, requests
 hari = datetime.date(2026, 12, 24); jadwal.kini = lambda: hari; out = {}; jadwal.keluar = lambda **k: out.update(k)
 def pilih(**e):
@@ -49,5 +49,5 @@ for mode, kode in (('ok', 0), ('putus', 4), ('tolak', 3)):
         try: posting.main(); c = 0
         except SystemExit as e: c = e.code
     eq(c, kode)
-eq([x['platforms'][0]['accountId'] for x in kirim], ['2', '3'])
+eq([x['platforms'][0]['accountId'] for x in kirim], ['2'])
 with M.patch.dict(os.environ, {'ZERNIO_AKUN': ''}): eq([a[2] for a in posting.dipilih([('tiktok', 'dimasnarik30', '1'), ('tiktok', 'arsipbumi.id', '4'), ('tiktok', 'saudarasekandung.id', '5')])], ['5']); print('posting OK (hanya akun yang disebut)'); shutil.rmtree(D)

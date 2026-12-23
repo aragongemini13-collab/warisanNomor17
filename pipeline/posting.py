@@ -1,9 +1,9 @@
-"""Posting ke semua akun TikTok/Instagram/YouTube yang terhubung di ZERNIO_API_KEY (kecuali akun seri lain di BUKAN).
+"""Posting ke semua akun (platform di status.json) yang terhubung di ZERNIO_API_KEY (kecuali akun seri lain di BUKAN).
 Variable ZERNIO_AKUN (opsional) membatasi tujuan, mis. "tiktok:akunku". Repo boleh privat: video diunggah langsung ke Zernio.
 posting.py cek | posting.py <folder: video.mp4, sampul.png, caption.json> <hasil.json>"""
 import json, os, subprocess, sys
 import requests
-from umum import baca, tulis, log
+from umum import AKAR, baca, tulis, log
 Z = 'https://zernio.com/api/v1'; H = {'Authorization': 'Bearer ' + os.environ.get('ZERNIO_API_KEY', '')}
 def api(m, p, **k):
     r = requests.request(m, Z + p, headers=H, timeout=180, **k)
@@ -14,9 +14,10 @@ def akun():
     return [(a.get('platform', '').lower(), (a.get('username') or '').lstrip('@').lower(), a.get('_id') or a.get('id')) for a in A if isinstance(a, dict)]
 BUKAN = ('dimasnarik', 'arsipbumi')   # akun seri lain: tidak pernah dipakai walau ikut terhubung
 def dipilih(A):
+    boleh = baca(os.path.join(AKAR, 'status.json')).get('platform', ['tiktok'])
     A = [a for a in A if not a[1].replace('.', '').replace('_', '').startswith(BUKAN)]
     mau = [x.strip().lower().replace('@', '') for x in os.environ.get('ZERNIO_AKUN', '').split(',') if x.strip()]
-    return [a for a in A if (not mau or any(m == a[1] or m == f'{a[0]}:{a[1]}' for m in mau)) and a[0] in ('tiktok', 'instagram', 'youtube')]
+    return [a for a in A if (not mau or any(m == a[1] or m == f'{a[0]}:{a[1]}' for m in mau)) and a[0] in boleh]
 def unggah(f, tipe):
     d = api('POST', '/media/presign', json={'filename': os.path.basename(f), 'contentType': tipe, 'size': os.path.getsize(f)}); d = d.get('data', d)
     subprocess.run(['curl', '-sSf', '--retry', '3', '-X', 'PUT', '-H', 'Content-Type: ' + tipe, '-T', f, d['uploadUrl']], check=True); return d['publicUrl']
