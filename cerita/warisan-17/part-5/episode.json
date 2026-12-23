@@ -1,0 +1,343 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 5,
+ "judul": "Isi Kios Nomor 17",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  },
+  "ratna": {
+   "nama": "Bu Ratna",
+   "kulit": "#d6a077",
+   "baju": "#8a6fb0",
+   "celana": "#8a6fb0",
+   "rambut": "hijab",
+   "warna_rambut": "#d9764a",
+   "gaya": "gamis",
+   "suara": "Gacrux",
+   "arahan": "lembut seperti ibu-ibu, sedikit berbisik"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "kios",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Isi kios nomor tujuh belas bukan emas. Bukan juga uang."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "diam"
+    }
+   ],
+   "opsi": {
+    "gelap": true
+   },
+   "musik": "tegang"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "malam",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Cuma ada satu kaleng biskuit. Persis kayak punya gue."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "tanya",
+     "pose": "pikir",
+     "pos": "kiri"
+    }
+   ],
+   "benda": [
+    {
+     "nama": "meja",
+     "pos": "kanan",
+     "y": 760,
+     "skala": 0.8
+    },
+    {
+     "nama": "kaleng",
+     "pos": "kanan",
+     "y": 726,
+     "skala": 0.9
+    }
+   ],
+   "musik": "sendu"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "malam",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Di dalamnya ada sertifikat. Satu deret ruko. Semuanya atas nama gue."
+    ]
+   ],
+   "aktor": [],
+   "sisip": {
+    "nama": "sertifikat",
+    "teks": "a.n. BAYU"
+   },
+   "musik": "tegang",
+   "bunyi": "ting",
+   "efek": [
+    "pesta"
+   ]
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "ratna",
+     "Bapakmu nyicil ini tiga puluh tahun. Tiap Jumat. Kalau kakakmu tahu, pasti dijual."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "diam"
+    },
+    {
+     "id": "ratna",
+     "emosi": "sedih",
+     "pose": "pegang"
+    }
+   ],
+   "musik": "haru"
+  },
+  {
+   "lokasi": "ruko",
+   "waktu": "siang",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Dan ruko nomor enam belas? Itu kafenya Bang Raka."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "kaget",
+     "pose": "diam"
+    }
+   ],
+   "opsi": {
+    "nomor": 16,
+    "ruko": {
+     "16": "KAFE RAKA"
+    }
+   },
+   "musik": "hening",
+   "kamera": "mundur"
+  },
+  {
+   "lokasi": "polos",
+   "waktu": "siang",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Jadi selama ini, gue nyewa sama adik gue sendiri?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "kaget",
+     "pose": "tutup_muka"
+    }
+   ],
+   "opsi": {
+    "warna": "oranye"
+   },
+   "musik": "jenaka",
+   "efek": [
+    "kaget"
+   ]
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "sore",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Di bawah sertifikat itu, ada surat Bapak."
+    ]
+   ],
+   "aktor": [],
+   "sisip": {
+    "nama": "surat",
+    "teks": "DARI BAPAK"
+   },
+   "musik": "haru"
+  },
+  {
+   "lokasi": "ruang_tamu",
+   "waktu": "sore",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Raka selalu minta uang, jadi Bapak kasih uang. Bayu selalu kasih waktu, jadi Bapak kasih masa depan."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bapak",
+     "emosi": "tua",
+     "pose": "pinggang"
+    }
+   ],
+   "musik": "haru",
+   "kamera": "mundur"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Baru kali ini, gue lihat Bang Raka nangis."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "menangis",
+     "pose": "diam"
+    },
+    {
+     "id": "bayu",
+     "emosi": "sedih",
+     "pose": "diam"
+    }
+   ],
+   "musik": "haru"
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "bayu",
+     "Abang boleh tetap jualan. Sewanya, satu kaleng rengginang sebulan."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "kaget",
+     "pose": "diam",
+     "emosi2": "menangis",
+     "ganti": 0.6
+    },
+    {
+     "id": "bayu",
+     "emosi": "senang",
+     "pose": "sodor",
+     "bawa": "rengginang"
+    }
+   ],
+   "opsi": {
+    "papan": "KAFE BERDUA"
+   },
+   "musik": "jenaka"
+  },
+  {
+   "lokasi": "ruko",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Kalau kalian jadi gue, Bang Raka dimaafin nggak?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "senang",
+     "pose": "pegang",
+     "bawa": "kaleng"
+    }
+   ],
+   "opsi": {
+    "nomor": 16,
+    "ruko": {
+     "16": "KAFE BERDUA",
+     "17": "KIOS 17"
+    }
+   },
+   "musik": "haru"
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "TERNYATA",
+   "ISINYA",
+   "INI..."
+  ],
+  "warna": "oranye",
+  "aktor": [
+   {
+    "id": "raka",
+    "emosi": "kaget",
+    "pose": "diam"
+   },
+   {
+    "id": "bayu",
+    "emosi": "kaget",
+    "pose": "pegang",
+    "bawa": "kaleng"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "Misteri kunci nomor 17 terjawab! Kalau kalian jadi Bayu, Bang Raka dimaafin nggak? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Misteri kunci nomor 17 terjawab! Kalau kalian jadi Bayu, Bang Raka dimaafin nggak? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Ternyata Ini Isi Warisan Kaleng Karatan | Part 5 TAMAT #shorts",
+  "youtube": "Jawaban kunci nomor 17. Kalau kamu jadi Bayu, apa yang kamu lakukan?\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Kalau kalian jadi Bayu, Bang Raka dimaafin nggak? Mau cerita misteri apa selanjutnya? 👇"
+}

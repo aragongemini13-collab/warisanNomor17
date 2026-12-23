@@ -1,0 +1,324 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 3,
+ "judul": "Kakakmu Jangan Sampai Tahu",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  },
+  "ratna": {
+   "nama": "Bu Ratna",
+   "kulit": "#d6a077",
+   "baju": "#8a6fb0",
+   "celana": "#8a6fb0",
+   "rambut": "hijab",
+   "warna_rambut": "#d9764a",
+   "gaya": "gamis",
+   "suara": "Gacrux",
+   "arahan": "lembut seperti ibu-ibu, sedikit berbisik"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "pasar",
+   "waktu": "siang",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Hari Jumat, gue nekat nyari perempuan di foto itu."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "marah",
+     "pose": "pegang",
+     "bawa": "foto",
+     "masuk": "kiri"
+    }
+   ],
+   "musik": "tegang"
+  },
+  {
+   "lokasi": "ruko",
+   "waktu": "siang",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Sementara itu, Bang Raka nyewa ruko besar di dekat pasar. Mau buka kafe, katanya."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "senang",
+     "pose": "pinggang"
+    }
+   ],
+   "musik": "jenaka",
+   "opsi": {
+    "nomor": 16,
+    "ruko": {
+     "16": "KAFE RAKA"
+    }
+   },
+   "kamera": "mundur"
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Modal itu gampang, Yu. Yang penting gaya!"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "tertawa",
+     "pose": "angkat"
+    }
+   ],
+   "musik": "jenaka",
+   "opsi": {
+    "papan": "KAFE RAKA"
+   },
+   "efek": [
+    "uang"
+   ]
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Kursinya impor. Lampunya impor. Kopinya? Sachet."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "senang",
+     "pose": "sodor",
+     "bawa": "kopi"
+    }
+   ],
+   "musik": "jenaka",
+   "opsi": {
+    "papan": "KAFE RAKA"
+   },
+   "kamera": "geser",
+   "bunyi": "pop"
+  },
+  {
+   "lokasi": "pasar",
+   "waktu": "sore",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Gue muter pasar tiga jam. Nanya ke semua orang. Nggak ada yang kenal."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "sedih",
+     "pose": "sodor",
+     "bawa": "foto",
+     "jalan": "kanan",
+     "keringat": true
+    }
+   ],
+   "musik": "sendu",
+   "kamera": "geser"
+  },
+  {
+   "lokasi": "pasar",
+   "waktu": "sore",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Sampai seorang ibu penjual kue ngelihat foto itu. Dan kuenya jatuh."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "datar",
+     "pose": "sodor",
+     "bawa": "foto"
+    },
+    {
+     "id": "ratna",
+     "emosi": "datar",
+     "pose": "diam",
+     "emosi2": "kaget",
+     "ganti": 0.6
+    }
+   ],
+   "musik": "tegang",
+   "bunyi": "jatuh"
+  },
+  {
+   "lokasi": "pasar",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "ratna",
+     "Kamu... Bayu, ya?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "ratna",
+     "emosi": "kaget",
+     "pose": "tutup_muka",
+     "emosi2": "sedih",
+     "ganti": 0.4
+    }
+   ],
+   "musik": "hening",
+   "kamera": "maju"
+  },
+  {
+   "lokasi": "polos",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Padahal, gue belum nyebut nama."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "diam",
+     "keringat": true
+    }
+   ],
+   "opsi": {
+    "warna": "biru"
+   },
+   "musik": "tegang",
+   "efek": [
+    "kaget"
+   ]
+  },
+  {
+   "lokasi": "pasar",
+   "waktu": "sore",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "ratna",
+     "Akhirnya kamu datang. Tapi kakakmu jangan sampai tahu. Janji, ya?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "ratna",
+     "emosi": "curiga",
+     "pose": "pegang"
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "diam"
+    }
+   ],
+   "musik": "tegang",
+   "kamera": "miring"
+  },
+  {
+   "lokasi": "ruko",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "bayu",
+     "Kenapa Bang Raka nggak boleh tahu? Tulis tebakan kalian. Petunjuknya sudah muncul di video ini."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "tanya",
+     "pose": "pegang",
+     "bawa": "kunci",
+     "pos": "kiri"
+    }
+   ],
+   "musik": "tegang",
+   "opsi": {
+    "nomor": 16,
+    "ruko": {
+     "16": "KAFE RAKA"
+    }
+   },
+   "efek": [
+    "tanya"
+   ],
+   "kamera": "maju"
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "KAKAKMU",
+   "JANGAN",
+   "SAMPAI TAHU"
+  ],
+  "warna": "biru",
+  "aktor": [
+   {
+    "id": "ratna",
+    "emosi": "curiga",
+    "pose": "pegang"
+   },
+   {
+    "id": "bayu",
+    "emosi": "kaget",
+    "pose": "diam"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "Dia tahu nama Bayu, padahal belum kenalan. Kenapa Bang Raka nggak boleh tahu? Petunjuknya ada di video ini. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Dia tahu nama Bayu, padahal belum kenalan. Kenapa Bang Raka nggak boleh tahu? Petunjuknya ada di video ini. #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Dia Tahu Namaku Padahal Belum Kenalan | Part 3 #shorts",
+  "youtube": "Perempuan di foto itu akhirnya ketemu. Tapi dia minta satu hal: Bang Raka jangan sampai tahu.\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Kenapa Bang Raka nggak boleh tahu? Ada petunjuk angka di video ini, sudah ketemu belum? 👇"
+}

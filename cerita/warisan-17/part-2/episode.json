@@ -1,0 +1,307 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 2,
+ "judul": "Perempuan di Foto",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  },
+  "ratna": {
+   "nama": "Bu Ratna",
+   "kulit": "#d6a077",
+   "baju": "#8a6fb0",
+   "celana": "#8a6fb0",
+   "rambut": "hijab",
+   "warna_rambut": "#d9764a",
+   "gaya": "gamis",
+   "suara": "Gacrux",
+   "arahan": "lembut seperti ibu-ibu, sedikit berbisik"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "kamar",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Malam itu, Bang Raka hampir ngerebut kunci gue."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "curiga",
+     "pose": "diam",
+     "masuk": "kiri"
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "pegang",
+     "bawa": "kunci"
+    }
+   ],
+   "musik": "tegang"
+  },
+  {
+   "lokasi": "kamar",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "raka",
+     "Kunci apa itu, Yu? Sini, Abang lihat."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "curiga",
+     "pose": "tunjuk"
+    },
+    {
+     "id": "bayu",
+     "emosi": "datar",
+     "pose": "pegang",
+     "bawa": "kunci",
+     "keringat": true
+    }
+   ],
+   "musik": "tegang",
+   "kamera": "geser"
+  },
+  {
+   "lokasi": "kamar",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Cuma kunci gudang, Bang."
+    ],
+    [
+     "narasi",
+     "Untung dia percaya."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "tanya",
+     "pose": "pinggang",
+     "keringat": true
+    }
+   ],
+   "musik": "tegang",
+   "kamera": "diam"
+  },
+  {
+   "lokasi": "halaman",
+   "waktu": "siang",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Besoknya, dia pulang bawa mobil baru. Klaksonnya dibunyiin tiga kali. Biar satu kampung tahu."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "tertawa",
+     "pose": "angkat",
+     "pos": "kiri"
+    }
+   ],
+   "benda": [
+    {
+     "nama": "mobil",
+     "pos": "kanan",
+     "y": 842,
+     "skala": 1.25,
+     "depan": true
+    }
+   ],
+   "musik": "jenaka",
+   "bunyi": "klakson",
+   "kamera": "mundur"
+  },
+  {
+   "lokasi": "halaman",
+   "waktu": "siang",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Kalengnya gimana, Yu? Masih bau karat?"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "tertawa",
+     "pose": "ketawa"
+    },
+    {
+     "id": "bayu",
+     "emosi": "marah",
+     "pose": "diam"
+    }
+   ],
+   "musik": "jenaka",
+   "efek": [
+    "haha"
+   ]
+  },
+  {
+   "lokasi": "kamar",
+   "waktu": "sore",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Gue diem aja. Tapi pas gue bersihin kalengnya, ada sesuatu nempel di bawah."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "datar",
+     "pose": "pegang",
+     "bawa": "kaleng",
+     "emosi2": "kaget",
+     "ganti": 0.72
+    }
+   ],
+   "musik": "sendu"
+  },
+  {
+   "lokasi": "kamar",
+   "waktu": "sore",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Foto lama. Bapak, sama perempuan yang nggak pernah gue lihat."
+    ]
+   ],
+   "aktor": [],
+   "sisip": {
+    "nama": "foto"
+   },
+   "musik": "tegang",
+   "bunyi": "ting"
+  },
+  {
+   "lokasi": "kamar",
+   "waktu": "sore",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Di belakangnya ada tulisan. Setiap Jumat."
+    ]
+   ],
+   "aktor": [],
+   "sisip": {
+    "nama": "surat",
+    "teks": "SETIAP JUMAT"
+   },
+   "musik": "tegang",
+   "kamera": "miring"
+  },
+  {
+   "lokasi": "jalan",
+   "waktu": "sore",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Gue merinding. Dulu, tiap Jumat, Bapak selalu pergi sendirian. Dan nggak pernah mau bilang ke mana."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bapak",
+     "emosi": "tua",
+     "pose": "diam",
+     "jalan": "kanan",
+     "lihat": "kanan"
+    }
+   ],
+   "musik": "haru",
+   "kamera": "geser"
+  },
+  {
+   "lokasi": "kamar",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Menurut kalian, dia siapa? Istri rahasia, rekan bisnis, atau orang yang Bapak utangi? Tulis tebakan kalian."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "tanya",
+     "pose": "pegang",
+     "bawa": "foto"
+    }
+   ],
+   "musik": "tegang",
+   "efek": [
+    "tanya"
+   ],
+   "kamera": "miring"
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "SIAPA",
+   "PEREMPUAN",
+   "DI FOTO INI?"
+  ],
+  "warna": "merah",
+  "aktor": [
+   {
+    "id": "bayu",
+    "emosi": "kaget",
+    "pose": "pegang",
+    "bawa": "foto"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "Di bawah kaleng karatan itu ada foto Bapak sama perempuan misterius. Menurut kalian dia siapa? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Di bawah kaleng karatan itu ada foto Bapak sama perempuan misterius. Menurut kalian dia siapa? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Ada Foto Perempuan Misterius di Kaleng Warisan Bapak | Part 2 #shorts",
+  "youtube": "Bayu menemukan foto lama bertuliskan 'Setiap Jumat'. Siapa perempuan itu?\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Perempuan di foto itu siapa? A. Istri rahasia B. Rekan bisnis C. Orang yang Bapak utangi 👇"
+}

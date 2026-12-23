@@ -223,8 +223,8 @@ const SH=[
 }]];
 function frame(n){f=n;t=n/30;shake=0;let i=SH.length-1;while(i>0&&t<SH[i][0]-1e-6)i--;c.setTransform(2,0,0,2,0,0);c.fillStyle="#222";c.fillRect(0,0,W,H);c.save();SH[i][1]();c.restore();
  const q=c.createRadialGradient(270,480,330,270,480,640);q.addColorStop(0,'rgba(30,10,50,0)');q.addColorStop(1,'rgba(30,10,50,.42)');c.fillStyle=q;c.fillRect(0,0,W,H);
- if(i&&t-SH[i][0]<.1){c.fillStyle=`rgba(255,248,230,${.5*(1-(t-SH[i][0])/.1)})`;c.fillRect(0,0,W,H)}}
+ if(i&&t-SH[i][0]<.1){c.fillStyle=`rgba(255,248,230,${.5*(1-(t-SH[i][0])/.1)})`;c.fillRect(0,0,W,H)}teks()}
 // mulut Bayu hanya bergerak saat bicara langsung ke penonton
 const _talk=talk;
-window.setT=j=>{T=j;for(const s of T.segments)if(s.who=="bayu"&&s.start<49)s.who="narasi"};
+window.setT=j=>{T=j;setTeks(j);for(const s of T.segments)if(s.who=="bayu"&&s.start<49)s.who="narasi"};
 window.shot=n=>{frame(n);return cv.toDataURL('image/jpeg',.93)};

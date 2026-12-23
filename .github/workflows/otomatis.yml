@@ -1,0 +1,78 @@
+name: "Warisan Otomatis"
+# Dicek tiap hari 19.10 WIB; tayang 1 part setiap 4 hari (jeda_hari di status.json).
+# Secret : GEMINI_API_KEY (suara & naskah), ZERNIO_API_KEY (posting)
+# Variable: ZERNIO_AKUN = nama akun tujuan. Selama kosong, TIDAK ada yang diposting; video tetap masuk Releases.
+on:
+  schedule:
+    - cron: '10 12 * * *'
+  workflow_dispatch:
+    inputs:
+      mode: {description: 'normal = sesuai jadwal | buat_ulang = render ulang tanpa posting | uji = tes tanpa Gemini & tanpa posting | cek = lihat akun Zernio', type: choice, options: [normal, buat_ulang, uji, cek], default: normal}
+      part: {description: 'Part tertentu, mis. warisan-17/2. Diisi + mode normal = tayang sekarang tanpa menunggu 4 hari', required: false, default: ''}
+permissions: {contents: write, issues: write}
+concurrency: {group: otomatis, cancel-in-progress: false}
+jobs:
+  jalan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      ZERNIO_AKUN: ${{ vars.ZERNIO_AKUN }}
+      TIKTOK_PRIVACY: ${{ vars.TIKTOK_PRIVACY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: '3.12', cache: pip}
+      - run: |
+          pip install -q -r requirements.txt
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - id: p
+        name: Tentukan pekerjaan hari ini
+        env: {IN_MODE: '${{ inputs.mode }}', IN_PART: '${{ inputs.part }}'}
+        run: |
+          python3 pipeline/jadwal.py pilih
+          git add cerita status.json; git diff --cached --quiet || { git commit -qm "naskah baru"; git push -q; }
+      - if: steps.p.outputs.aksi == 'cek'
+        run: python3 pipeline/posting.py cek
+      - if: contains(fromJSON('["buat","buat_posting","uji"]'), steps.p.outputs.aksi)
+        uses: actions/setup-node@v5
+        with: {node-version: '22'}
+      - name: Buat video
+        if: contains(fromJSON('["buat","buat_posting","uji"]'), steps.p.outputs.aksi)
+        env: {ID: '${{ steps.p.outputs.id }}', AKSI: '${{ steps.p.outputs.aksi }}', WHISPER_MODEL: medium}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          npm i -g --silent playwright@1.56 && npx --yes playwright@1.56 install --with-deps chromium > /dev/null
+          python3 pipeline/buat.py "$ID" $([ "$AKSI" = uji ] && echo --palsu)
+      - if: steps.p.outputs.aksi == 'uji'
+        uses: actions/upload-artifact@v6
+        with: {name: uji, path: hasil/, retention-days: 3}
+      - name: Simpan ke Releases
+        if: contains(fromJSON('["buat","buat_posting"]'), steps.p.outputs.aksi)
+        env: {ID: '${{ steps.p.outputs.id }}'}
+        run: |
+          TAG=$(echo "$ID" | tr / -)
+          python3 -c "import json;c=json.load(open('hasil/caption.json'));open('hasil/catatan.md','w').write('\n\n'.join(f'**{k}**\n\n{v}' for k,v in c.items()));open('hasil/judul','w').write(c['judul'])"
+          gh release delete "$TAG" --yes 2>/dev/null || true
+          gh release create "$TAG" hasil/video.mp4 hasil/sampul.png hasil/caption.json --title "$(cat hasil/judul)" --notes-file hasil/catatan.md
+          python3 pipeline/jadwal.py siap "$ID"
+          git add status.json; git commit -qm "$ID: video siap"; git push -q
+      - name: Posting
+        if: contains(fromJSON('["posting","buat_posting"]'), steps.p.outputs.aksi)
+        env: {ID: '${{ steps.p.outputs.id }}'}
+        run: |
+          simpan(){ git add status.json; git commit -qm "$ID: $1"; git pull -q --rebase; git push -q; }
+          [ -f hasil/video.mp4 ] || gh release download "$(echo "$ID" | tr / -)" -D hasil
+          python3 pipeline/posting.py cek pasti
+          python3 pipeline/jadwal.py mengirim "$ID"; simpan "mulai posting"   # dicatat dulu supaya tidak pernah terposting dua kali
+          kode=0; python3 pipeline/posting.py hasil hasil.json || kode=$?
+          if [ $kode = 3 ]; then python3 pipeline/jadwal.py siap "$ID"; simpan "posting gagal, dicoba lagi besok"; exit 1; fi
+          [ $kode = 0 ] || exit $kode
+          python3 pipeline/jadwal.py tayang "$ID" hasil.json; simpan "tayang"
+          if [ -f hasil.json.sebagian ]; then cat hasil.json.sebagian; exit 1; fi
+      - name: Laporkan kalau gagal
+        if: failure()
+        run: gh issue create --title "Warisan Otomatis gagal ($(date +%F)) ${{ steps.p.outputs.id }}" --body "Lihat ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

@@ -1,0 +1,318 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 4,
+ "judul": "Kunci Itu Akhirnya Masuk",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  }
+ },
+ "shot": [
+  {
+   "lokasi": "kafe",
+   "waktu": "siang",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Tiga bulan. Bang Raka cuma butuh tiga bulan buat ngabisin lima miliar."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "tertawa",
+     "pose": "angkat",
+     "emosi2": "kaget",
+     "ganti": 0.6
+    }
+   ],
+   "efek": [
+    "uang"
+   ],
+   "musik": "jenaka",
+   "opsi": {
+    "papan": "KAFE RAKA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "malam",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Kafenya sepi. Mobilnya dijual. Tagihan sewanya numpuk."
+    ]
+   ],
+   "aktor": [],
+   "sisip": {
+    "nama": "tagihan",
+    "teks": "SEWA RUKO"
+   },
+   "musik": "sendu",
+   "opsi": {
+    "papan": "KAFE RAKA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Yang punya ruko ini kejam, Yu! Nggak pernah mau nongol!"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "sedih",
+     "pose": "kepal"
+    },
+    {
+     "id": "bayu",
+     "emosi": "datar",
+     "pose": "diam"
+    }
+   ],
+   "musik": "sendu",
+   "opsi": {
+    "papan": "KAFE RAKA"
+   }
+  },
+  {
+   "lokasi": "kafe",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "narasi",
+     "Terus, matanya berhenti di kunci gue."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "curiga",
+     "pose": "diam"
+    },
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "pegang",
+     "bawa": "kunci"
+    }
+   ],
+   "musik": "hening",
+   "kamera": "miring",
+   "opsi": {
+    "papan": "KAFE RAKA"
+   }
+  },
+  {
+   "lokasi": "polos",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "raka",
+     "Itu pasti kunci brankas. Siniin!"
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "raka",
+     "emosi": "marah",
+     "pose": "raih"
+    }
+   ],
+   "opsi": {
+    "warna": "merah",
+    "getar": true
+   },
+   "musik": "tegang",
+   "efek": [
+    "kaget"
+   ]
+  },
+  {
+   "lokasi": "jalan",
+   "waktu": "malam",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Gue lari hujan-hujanan. Cuma satu tempat yang ada di kepala gue."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "kepal",
+     "jalan": "kanan",
+     "lihat": "kanan"
+    }
+   ],
+   "musik": "tegang",
+   "efek": [
+    "hujan",
+    "petir"
+   ],
+   "kamera": "geser",
+   "bunyi": "petir"
+  },
+  {
+   "lokasi": "ruko",
+   "waktu": "malam",
+   "jenis": "lebar",
+   "naskah": [
+    [
+     "narasi",
+     "Kata Bu Ratna, kios nomor tujuh belas. Persis di sebelah kafe Bang Raka."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "pegang",
+     "bawa": "kunci",
+     "pos": "kiri"
+    }
+   ],
+   "opsi": {
+    "nomor": 16,
+    "ruko": {
+     "16": "KAFE RAKA"
+    }
+   },
+   "musik": "tegang",
+   "efek": [
+    "hujan"
+   ]
+  },
+  {
+   "lokasi": "ruko",
+   "waktu": "malam",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Kuncinya masuk. Klik."
+    ]
+   ],
+   "aktor": [],
+   "sisip": {
+    "nama": "kunci"
+   },
+   "musik": "hening",
+   "bunyi": "klik"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "malam",
+   "jenis": "sedang",
+   "naskah": [
+    [
+     "narasi",
+     "Pintunya kebuka. Dan yang gue lihat di dalam, bikin lutut gue lemes."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "tutup_muka",
+     "masuk": "kanan"
+    }
+   ],
+   "opsi": {
+    "gelap": true
+   },
+   "musik": "tegang",
+   "bunyi": "pintu"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "malam",
+   "jenis": "dekat",
+   "naskah": [
+    [
+     "bayu",
+     "Tebakan terakhir. Isinya apa? Jawabannya, di part lima."
+    ]
+   ],
+   "aktor": [
+    {
+     "id": "bayu",
+     "emosi": "kaget",
+     "pose": "pegang",
+     "bawa": "kunci",
+     "emosi2": "tanya",
+     "ganti": 0.35
+    }
+   ],
+   "opsi": {
+    "gelap": true
+   },
+   "efek": [
+    "tanya"
+   ],
+   "musik": "tegang",
+   "kamera": "miring"
+  }
+ ],
+ "sampul": {
+  "judul": [
+   "KUNCI 17",
+   "AKHIRNYA",
+   "TERBUKA!"
+  ],
+  "warna": "merah",
+  "aktor": [
+   {
+    "id": "raka",
+    "emosi": "marah",
+    "pose": "raih"
+   },
+   {
+    "id": "bayu",
+    "emosi": "kaget",
+    "pose": "pegang",
+    "bawa": "kunci"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "5 miliar habis dalam 3 bulan. Sekarang Bang Raka ngincar kunci nomor 17. Tebakan terakhir: isi kiosnya apa? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "5 miliar habis dalam 3 bulan. Sekarang Bang Raka ngincar kunci nomor 17. Tebakan terakhir: isi kiosnya apa? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "5 Miliar Habis dalam 3 Bulan, Sekarang Dia Mau Kunciku | Part 4 #shorts",
+  "youtube": "Kunci nomor 17 akhirnya menemukan pintunya. Apa yang ada di dalam?\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Tebakan terakhir! Isi kios nomor 17 apa? 👇"
+}

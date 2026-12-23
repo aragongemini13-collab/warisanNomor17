@@ -1,0 +1,61 @@
+{
+ "seri": "Warisan Nomor 17",
+ "part": 1,
+ "judul": "Kaleng Karatan",
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  }
+ },
+ "shot": [],
+ "sampul": {
+  "judul": [
+   "5 MILIAR",
+   "VS KALENG",
+   "KARATAN"
+  ],
+  "warna": "biru",
+  "aktor": [
+   {
+    "id": "raka",
+    "emosi": "tertawa",
+    "pose": "angkat"
+   },
+   {
+    "id": "bayu",
+    "emosi": "sedih",
+    "pose": "pegang",
+    "bawa": "kaleng"
+   }
+  ]
+ },
+ "caption": {
+  "tiktok": "Kakak dapat 5 miliar, adik cuma dapat kaleng biskuit karatan. Isinya kunci nomor 17. Menurut kalian itu kunci apa? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Kakak dapat 5 miliar, adik cuma dapat kaleng biskuit karatan. Isinya kunci nomor 17. Menurut kalian itu kunci apa? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Kakak Dapat 5 Miliar, Adik Cuma Dapat Kaleng Karatan | Part 1 #shorts",
+  "youtube": "Bapak meninggalkan warisan yang nggak adil. Atau justru sebaliknya? Tebak kunci nomor 17 itu membuka apa.\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+ },
+ "pertanyaan": "Kunci nomor 17 itu buat buka apa? A. Brankas B. Rumah rahasia C. Utang Bapak D. Lainnya 👇"
+}

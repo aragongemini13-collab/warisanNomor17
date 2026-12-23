@@ -1,0 +1,51 @@
+"""Menentukan apa yang dikerjakan hari ini + mencatat status.json.
+jadwal.py pilih | siap <id> | mengirim <id> | tayang <id> <hasil.json>"""
+import datetime, glob, os, sys
+from umum import AKAR, baca, tulis, log, folder
+F = os.path.join(AKAR, 'status.json')
+def kini(): return (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=7)).date()
+def urutan(st):
+    """semua part menurut urutan cerita dibuat"""
+    out = []
+    for s in st['cerita']: out += [f'{s}/{p}' for p in range(1, baca(os.path.join(AKAR, 'cerita', s, 'cerita.json'))['jumlah_part'] + 1)]
+    return out
+def keluar(**k):
+    for a, b in k.items():
+        log(f'{a} = {b}')
+        if os.environ.get('GITHUB_OUTPUT'): open(os.environ['GITHUB_OUTPUT'], 'a').write(f'{a}={b}\n')
+def catat(tx):
+    log(tx)
+    if os.environ.get('GITHUB_STEP_SUMMARY'): open(os.environ['GITHUB_STEP_SUMMARY'], 'a').write(tx + '\n\n')
+def pilih():
+    st = baca(F); E = os.environ.get; paksa = (E('IN_PART') or '').strip(); mode = E('IN_MODE') or 'normal'
+    kunci = bool(E('ZERNIO_API_KEY')) and bool((E('ZERNIO_AKUN') or '').strip()); gem = bool(E('GEMINI_API_KEY')); P = st['part']
+    if mode == 'uji': return keluar(aksi='uji', id=paksa or 'warisan-17/2')
+    if mode == 'cek': return keluar(aksi='cek', id='-')
+    macet = [i for i, v in P.items() if v['status'] == 'mengirim']
+    if macet: raise SystemExit(f'{macet[0]} pernah mulai diposting tapi hasilnya tidak tercatat. Cek dulu di TikTok/Instagram. Kalau sudah tayang, ubah statusnya di status.json jadi "tayang"; kalau belum, jadi "siap".')
+    sisa = [i for i in urutan(st) if P.get(i, {}).get('status') != 'tayang']
+    if not sisa:
+        if not gem: catat('Semua part sudah tayang. Isi secret GEMINI_API_KEY supaya cerita baru bisa ditulis.'); return keluar(aksi='tunggu', id='-')
+        tgl0 = max(v['tanggal'] for v in P.values())
+        if (kini() - datetime.date.fromisoformat(tgl0)).days < st['jeda_hari']: return keluar(aksi='tunggu', id='-')
+        import naskah; st['cerita'].append(naskah.cerita_baru()); tulis(F, st); sisa = [st['cerita'][-1] + '/1']
+    idp = paksa or sisa[0]
+    if paksa and paksa not in urutan(st): raise SystemExit(f'part "{paksa}" tidak ada')
+    if paksa and P.get(paksa, {}).get('status') == 'tayang': raise SystemExit(f'{paksa} sudah tayang')
+    s = P.get(idp, {}).get('status'); tgl = [v['tanggal'] for v in P.values() if v['status'] == 'tayang']
+    lewat = (kini() - datetime.date.fromisoformat(max(tgl))).days if tgl else 999
+    if s == 'siap' and mode != 'buat_ulang':
+        if not kunci: catat(f'{idp} sudah siap di Releases. Posting menunggu secret ZERNIO_API_KEY dan variable ZERNIO_AKUN.'); return keluar(aksi='tunggu', id=idp)
+        if lewat < st['jeda_hari'] and not paksa: catat(f'{idp} siap, tayang {st["jeda_hari"] - lewat} hari lagi.'); return keluar(aksi='tunggu', id=idp)
+        return keluar(aksi='posting', id=idp)
+    if tgl and lewat < st['jeda_hari'] - 1 and not paksa: catat(f'Belum jadwalnya: {idp} tayang {st["jeda_hari"] - lewat} hari lagi.'); return keluar(aksi='tunggu', id=idp)   # H-1: video disiapkan
+    f = folder(idp) + '/episode.json'
+    if not gem and (not os.path.exists(f) or baca(f)['shot']): catat(f'{idp} butuh suara. Isi secret GEMINI_API_KEY dulu.'); return keluar(aksi='tunggu', id=idp)
+    if not os.path.exists(f): import naskah; naskah.naskah_part(idp)
+    keluar(aksi='buat_posting' if kunci and (lewat >= st['jeda_hari'] or paksa) and mode != 'buat_ulang' else 'buat', id=idp)
+def main():
+    if sys.argv[1] == 'pilih': return pilih()
+    st = baca(F); idp = sys.argv[2]; v = st['part'].setdefault(idp, {}); v['status'] = sys.argv[1]; v['tanggal'] = kini().isoformat()
+    if len(sys.argv) > 3: v['tautan'] = baca(sys.argv[3])
+    tulis(F, st)
+if __name__ == '__main__': main()
