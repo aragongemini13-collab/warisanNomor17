@@ -2,7 +2,7 @@
 import datetime, json, os, shutil, subprocess, sys, tempfile, unittest.mock as M
 A = os.path.dirname(os.path.abspath(__file__)); D = tempfile.mkdtemp(); 
 for x in ('pipeline', 'cerita', 'mesin'): shutil.copytree(f'{A}/{x}', f'{D}/{x}')
-json.dump({'jeda_hari': 4, 'platform': ['tiktok'], 'cerita': ['warisan-17'], 'part': {}}, open(D + '/status.json', 'w')); sys.path.insert(0, D + '/pipeline')
+json.dump({'jeda_hari': 4, 'platform': ['tiktok'], 'cerita': ['warisan-17', 'musim-2'], 'part': {}}, open(D + '/status.json', 'w')); sys.path.insert(0, D + '/pipeline')
 import jadwal, posting, naskah, gemini, requests
 hari = datetime.date(2026, 12, 24); jadwal.kini = lambda: hari; out = {}; jadwal.keluar = lambda **k: out.update(k)
 def pilih(**e):
