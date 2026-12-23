@@ -21,6 +21,20 @@ def dipilih(A):
 def unggah(f, tipe):
     d = api('POST', '/media/presign', json={'filename': os.path.basename(f), 'contentType': tipe, 'size': os.path.getsize(f)}); d = d.get('data', d)
     subprocess.run(['curl', '-sSf', '--retry', '3', '-X', 'PUT', '-H', 'Content-Type: ' + tipe, '-T', f, d['uploadUrl']], check=True); return d['publicUrl']
+def tunggu_terbit(idp, r):
+    """pantau sampai TikTok selesai memproses (maks 10 menit); gagal membaca status tidak dianggap gagal posting"""
+    import time
+    for _ in range(int(os.environ.get('MAKS_PANTAU', '40'))):
+        q = (r.get('platforms') or [{}])[0]; s = str(q.get('status') or r.get('status') or '').lower()
+        if s in ('published', 'failed', 'partial', 'cancelled') or not idp: break
+        time.sleep(15)
+        try: r = api('GET', f'/posts/{idp}'); r = r.get('post', r)
+        except Exception as e: log('status belum terbaca:', str(e)[:160])
+    return r
+def terbaru():
+    r = api('GET', '/posts?limit=3'); L = r.get('posts', r.get('data', [])) if isinstance(r, dict) else r
+    for x in L[:3]:
+        for q in x.get('platforms') or [{}]: log('posting:', x.get('createdAt', ''), q.get('platform'), '| status', q.get('status') or x.get('status'), '|', q.get('platformPostUrl') or '-', '|', q.get('errorMessage') or q.get('error') or '', '|', (x.get('content') or '')[:50].replace(chr(10), ' '))
 def main():
     if not os.environ.get('ZERNIO_API_KEY'): raise SystemExit('Secret ZERNIO_API_KEY belum diisi')
     A = akun(); D = dipilih(A)
@@ -28,6 +42,9 @@ def main():
         for a in A: log(f'- {a[0]}:{a[1]}', '<- TUJUAN POSTING' if a in D else '(tidak dipakai)')
         if not D: log('Belum ada tujuan. Hubungkan TikTok/Instagram di zernio.com.')
         if len(sys.argv) > 2 and not D: sys.exit(1)
+        if len(sys.argv) == 2:
+            try: terbaru()
+            except Exception as e: log('daftar posting tidak terbaca:', e)
         return
     if not D: raise SystemExit('Tidak ada akun tujuan. Yang terhubung: ' + ', '.join(f'{a[0]}:{a[1]}' for a in A))
     d = sys.argv[1]; C = baca(d + '/caption.json'); hasil, gagal, ragu = {}, [], []
@@ -39,7 +56,10 @@ def main():
         if p == 'instagram': T['platformSpecificData'] = {'instagramThumbnail': cov}
         if p != 'tiktok': B['firstComment'] = C['pertanyaan']
         else: B['content'] = (C['tiktok'] + '\n\n' + C['pertanyaan'])[:2200]; B['tiktokSettings'] = {'privacy_level': os.environ.get('TIKTOK_PRIVACY') or 'PUBLIC_TO_EVERYONE', 'allow_comment': True, 'allow_duet': True, 'allow_stitch': True, 'content_preview_confirmed': True, 'express_consent_given': True, 'video_cover_image_url': cov}
-        try: r = api('POST', '/posts', json=B); r = r.get('post', r); q = (r.get('platforms') or [{}])[0]; hasil[f'{p}:{u}'] = f"{q.get('status') or r.get('status', 'terkirim')} {q.get('platformPostUrl', '')}".strip(); log(p, u, hasil[f'{p}:{u}'])
+        try:
+            r = api('POST', '/posts', json=B); r = r.get('post', r); r = tunggu_terbit(r.get('_id') or r.get('id'), r); q = (r.get('platforms') or [{}])[0]
+            if str(q.get('status') or r.get('status')).lower() == 'failed': raise RuntimeError('ditolak ' + p + ': ' + str(q.get('errorMessage') or q.get('error') or 'tanpa keterangan'))
+            hasil[f'{p}:{u}'] = f"{q.get('status') or r.get('status', 'terkirim')} {q.get('platformPostUrl', '')}".strip(); log(p, u, hasil[f'{p}:{u}'])
         except (requests.Timeout, requests.ConnectionError) as e: ragu.append(f'{p}:{u}'); hasil[f'{p}:{u}'] = 'TIDAK PASTI'; log('TIDAK PASTI (koneksi putus, cek manual)', p, u, e)
         except Exception as e: gagal.append(f'{p}:{u}: {e}'); hasil[f'{p}:{u}'] = 'GAGAL'; log('GAGAL', gagal[-1])
     tulis(sys.argv[2], hasil)
