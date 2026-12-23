@@ -2,5 +2,59 @@
  "seri": "Warisan Nomor 17",
  "jumlah_part": 5,
  "rahasia": "Kunci 17 membuka kios berisi sertifikat satu deret ruko atas nama Bayu, termasuk ruko 16 yang disewa Raka.",
- "status": "terkunci: jangan bocor sebelum Part 5"
+ "status": "terkunci: jangan bocor sebelum Part 5",
+ "mulai_part": 1,
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  },
+  "ratna": {
+   "nama": "Bu Ratna",
+   "kulit": "#d6a077",
+   "baju": "#8a6fb0",
+   "celana": "#8a6fb0",
+   "rambut": "hijab",
+   "warna_rambut": "#d9764a",
+   "gaya": "gamis",
+   "suara": "Gacrux",
+   "arahan": "lembut seperti ibu-ibu, sedikit berbisik"
+  },
+  "pengacara": {
+   "nama": "Pengacara",
+   "kulit": "#e0ab7c",
+   "baju": "#3f4b63",
+   "celana": "#333c52",
+   "rambut": "sisir",
+   "warna_rambut": "#6d6670",
+   "gaya": "jas",
+   "kacamata": "bulat",
+   "suara": "Charon",
+   "arahan": "berat, tenang, dan serius"
+  }
+ },
+ "premis": "Raka dapat lima miliar, Bayu cuma dapat kaleng biskuit karatan berisi kunci nomor 17.",
+ "ringkasan_akhir": "Bapak sudah meninggal. Bayu merawat Bapak tiga tahun; Raka hanya pulang saat Lebaran. Uang lima miliar Raka habis tiga bulan, kafenya di ruko 16 bangkrut. Kunci 17 membuka kios berisi sertifikat satu deret ruko atas nama Bayu, dicicil Bapak tiap Jumat lewat Bu Ratna. Bayu mengizinkan Raka tetap jualan dengan sewa satu kaleng rengginang sebulan. Kafe jadi KAFE BERDUA.",
+ "misteri_berikut": "Dari kaleng Bapak jatuh kunci kedua bernomor 18."
 }

@@ -4,7 +4,7 @@ const muat=(s,x,y,z,w,fl,ol)=>{c.font=`bold ${z}px "DejaVu Sans"`;const k=min(1,
 const BENDA={
  kaleng:()=>g(0,40,1,0,()=>tin()), kaleng_buka:()=>g(0,40,1,0,()=>tin(false)),
  rengginang:()=>g(0,40,1,0,()=>{for(const[x,y]of[[-34,-90],[0,-98],[34,-90],[-18,-110],[18,-112]]){el(x,y,25,11,"#f3d9a0",4);el(x-6,y,2.5,2,"#c99a55",0);el(x+6,y-3,2.5,2,"#c99a55",0)}tin(false)}),
- kunci:()=>g(-20,0,.5,-14,()=>key()),
+ kunci:(s)=>g(-20,0,.5,-14,()=>key(/^\d{1,2}$/.test(s||"")?s:"17")),
  foto:(s)=>{rc(-62,-52,124,104,"#fffdf4",3);c.save();c.beginPath();c.rect(-54,-44,108,72);c.clip();c.fillStyle="#cdb58a";c.fillRect(-54,-44,108,72);c.fillStyle="#b08e62";for(let i=0;i<4;i++)c.fillRect(-52+i*27,-34,23,40);c.fillStyle="#8f6f4c";c.fillRect(-54,10,108,20);g(-22,64,.24,0,()=>orang("bapak",{m:"old",still:1}));g(22,64,.24,0,()=>orang(CAST.ratna?"ratna":Object.keys(CAST).find(k=>k!="bapak"&&k!=(EP||{}).narator)||"bapak",{m:"calm",still:1}));c.fillStyle="rgba(150,100,40,.18)";c.fillRect(-54,-44,108,72);c.restore();muat(s||"",0,45,14,104)},
  surat:(s)=>{rc(-50,-60,100,120,"#fff8e4",3);muat(s||"SURAT",0,-36,17,86);garis(-20,5)},
  sertifikat:(s)=>{rc(-72,-54,144,108,"#fdf6dc",3);rc(-64,-46,128,92,"none",2,3,"#c9963d");muat("SERTIFIKAT",0,-22,17,112);muat(s||"a.n. BAYU",0,4,16,112,"#b23a48");pa("M-46 20 h52",0,4,"rgba(58,31,61,.6)");el(38,24,13,13,"#d9503f",4)},

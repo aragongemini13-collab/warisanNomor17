@@ -285,31 +285,50 @@
    "musik": "jenaka"
   },
   {
-   "lokasi": "ruko",
-   "waktu": "sore",
+   "lokasi": "kios",
+   "waktu": "malam",
+   "jenis": "sisip",
+   "naskah": [
+    [
+     "narasi",
+     "Tapi pas kaleng Bapak gue balik, ada yang jatuh. Kunci kedua. Nomor delapan belas."
+    ]
+   ],
+   "aktor": [],
+   "sisip": {
+    "nama": "kunci",
+    "teks": "18"
+   },
+   "musik": "tegang",
+   "bunyi": "tin",
+   "kamera": "miring"
+  },
+  {
+   "lokasi": "kios",
+   "waktu": "malam",
    "jenis": "dekat",
    "naskah": [
     [
      "bayu",
-     "Kalau kalian jadi gue, Bang Raka dimaafin nggak?"
+     "Sekarang, kunci ini buat buka apa lagi? Tulis tebakan kalian."
     ]
    ],
    "aktor": [
     {
      "id": "bayu",
-     "emosi": "senang",
+     "emosi": "kaget",
      "pose": "pegang",
-     "bawa": "kaleng"
+     "bawa": "kunci",
+     "teks": "18",
+     "emosi2": "tanya",
+     "ganti": 0.4
     }
    ],
-   "opsi": {
-    "nomor": 16,
-    "ruko": {
-     "16": "KAFE BERDUA",
-     "17": "KIOS 17"
-    }
-   },
-   "musik": "haru"
+   "musik": "tegang",
+   "efek": [
+    "tanya"
+   ],
+   "kamera": "maju"
   }
  ],
  "sampul": {
@@ -334,10 +353,10 @@
   ]
  },
  "caption": {
-  "tiktok": "Misteri kunci nomor 17 terjawab! Kalau kalian jadi Bayu, Bang Raka dimaafin nggak? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
-  "instagram": "Misteri kunci nomor 17 terjawab! Kalau kalian jadi Bayu, Bang Raka dimaafin nggak? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
-  "youtube_judul": "Ternyata Ini Isi Warisan Kaleng Karatan | Part 5 TAMAT #shorts",
-  "youtube": "Jawaban kunci nomor 17. Kalau kamu jadi Bayu, apa yang kamu lakukan?\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
+  "tiktok": "Misteri kunci nomor 17 terjawab! Tapi ternyata ada kunci kedua, nomor 18. Tebak buat buka apa? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "instagram": "Misteri kunci nomor 17 terjawab! Tapi ternyata ada kunci kedua, nomor 18. Tebak buat buka apa? #WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga",
+  "youtube_judul": "Ternyata Ini Isi Warisan Kaleng Karatan | Part 5 #shorts",
+  "youtube": "Jawaban kunci nomor 17, dan munculnya kunci nomor 18. Menurut kalian buat buka apa?\n\n#WarisanNomor17 #ceritabersambung #animasiindonesia #dramakeluarga #shorts"
  },
- "pertanyaan": "Kalau kalian jadi Bayu, Bang Raka dimaafin nggak? Mau cerita misteri apa selanjutnya? 👇"
+ "pertanyaan": "Kunci nomor 18 buat buka apa? Dan kalau kalian jadi Bayu, Bang Raka dimaafin nggak? 👇"
 }

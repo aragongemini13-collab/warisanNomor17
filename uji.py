@@ -3,7 +3,7 @@ import datetime, json, os, shutil, subprocess, sys, tempfile, unittest.mock as M
 A = os.path.dirname(os.path.abspath(__file__)); D = tempfile.mkdtemp(); 
 for x in ('pipeline', 'cerita', 'mesin'): shutil.copytree(f'{A}/{x}', f'{D}/{x}')
 json.dump({'jeda_hari': 4, 'cerita': ['warisan-17'], 'part': {}}, open(D + '/status.json', 'w')); sys.path.insert(0, D + '/pipeline')
-import jadwal, posting, requests
+import jadwal, posting, naskah, gemini, requests
 hari = datetime.date(2026, 12, 24); jadwal.kini = lambda: hari; out = {}; jadwal.keluar = lambda **k: out.update(k)
 def pilih(**e):
     out.clear()
@@ -12,18 +12,26 @@ def pilih(**e):
 def tandai(s, i): sys.argv = ['x', s, i]; jadwal.main()
 K = dict(GEMINI_API_KEY='x', ZERNIO_API_KEY='x', ZERNIO_AKUN='a'); eq = lambda a, b: a == b or sys.exit(f'GAGAL {a} != {b}')
 eq(pilih(), ('buat', 'warisan-17/1')); tandai('siap', 'warisan-17/1'); eq(pilih(), ('tunggu', 'warisan-17/1')); eq(pilih(ZERNIO_API_KEY='x'), ('tunggu', 'warisan-17/1')); eq(pilih(**K), ('posting', 'warisan-17/1'))
+# Gemini tiruan: kerangka musim & naskah part
+CT = json.load(open(A + '/cerita/warisan-17/part-4/episode.json')); minta = []
+def palsu(p, **k):
+    minta.append(p)
+    if p.startswith('Buat kerangka'): return json.dumps({'premis': 'p', 'rahasia': 'r', 'tokoh_baru': {}, 'part': [dict(judul='j', ringkasan='r', petunjuk='p', gantungan='g')] * 5, 'ringkasan_akhir': 'x', 'misteri_berikut': 'm3'}), []
+    return json.dumps({k: CT[k] for k in ('judul', 'shot', 'sampul', 'caption', 'pertanyaan')}), []
+gemini.generate = palsu
 tandai('mengirim', 'warisan-17/1')
 try: pilih(**K); sys.exit('GAGAL: harus berhenti')
 except SystemExit as e: assert 'mulai diposting' in str(e)
 tandai('tayang', 'warisan-17/1'); tgl = [hari]
-for p in range(2, 6):
-    i = f'warisan-17/{p}'
+semua = [f'{m}/{p}' for m in ('warisan-17', 'musim-2', 'musim-3', 'musim-4') for p in range(1, 6)][1:]
+for i in semua:
     for h in range(1, 5):
         hari += datetime.timedelta(1); a = pilih(**K)
-        if h < 3: eq(a, ('tunggu', i))
-        elif h == 3: eq(a, ('buat', i)); tandai('siap', i)
-        else: eq(a, ('posting', i)); tandai('tayang', i); tgl.append(hari)
-eq([(b - a).days for a, b in zip(tgl, tgl[1:])], [4] * 4); print('jadwal OK', *tgl)
+        if h == 3 and a[0] == 'buat': eq(a, ('buat', i)); tandai('siap', i)
+        elif h == 4: assert a[1] == i and a[0] in ('posting', 'buat_posting'), a; tandai('tayang', i); tgl.append(hari)
+        else: assert a[0] == 'tunggu', (a, i, h)
+eq({(b - a).days for a, b in zip(tgl, tgl[1:])}, {4}); nomor = [json.load(open(f'{D}/cerita/{i}/episode.json'.replace('/' + i.split('/')[1] + '/', '/part-' + i.split('/')[1] + '/')))['part'] for i in semua]; eq(nomor, list(range(2, 21)))
+bocor = [p for p in minta if 'bagian 5' not in p and p.startswith('Tulis') and 'JANGAN dibocorkan' not in p]; eq(bocor, []); print('jadwal OK: part 1 -', nomor[-1], tgl[0], '-', tgl[-1])
 class R:
     def __init__(s, c, j): s.status_code, s.j, s.text = c, j, str(j)
     def json(s): return s.j

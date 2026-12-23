@@ -1,0 +1,92 @@
+{
+ "seri": "Warisan Nomor 17",
+ "slug": "musim-2",
+ "mulai_part": 6,
+ "jumlah_part": 5,
+ "narator": "bayu",
+ "tokoh": {
+  "bayu": {
+   "nama": "Bayu",
+   "kulit": "#c98a5b",
+   "baju": "#5fa08c",
+   "celana": "#54678f",
+   "rambut": "acak",
+   "warna_rambut": "#33222e",
+   "gaya": "kaos",
+   "sandal": true,
+   "suara": "Puck",
+   "arahan": "hangat dan santai ala anak muda Jakarta, agak menahan emosi"
+  },
+  "raka": {
+   "nama": "Raka",
+   "kulit": "#d79a68",
+   "baju": "#f4efe6",
+   "celana": "#2c2f4a",
+   "rambut": "klimis",
+   "warna_rambut": "#1f1a2b",
+   "gaya": "perlente",
+   "kacamata": "hitam",
+   "suara": "Fenrir",
+   "arahan": "sombong dan lantang"
+  },
+  "ratna": {
+   "nama": "Bu Ratna",
+   "kulit": "#d6a077",
+   "baju": "#8a6fb0",
+   "celana": "#8a6fb0",
+   "rambut": "hijab",
+   "warna_rambut": "#d9764a",
+   "gaya": "gamis",
+   "suara": "Gacrux",
+   "arahan": "lembut seperti ibu-ibu, sedikit berbisik"
+  },
+  "pengacara": {
+   "nama": "Pengacara",
+   "kulit": "#e0ab7c",
+   "baju": "#3f4b63",
+   "celana": "#333c52",
+   "rambut": "sisir",
+   "warna_rambut": "#6d6670",
+   "gaya": "jas",
+   "kacamata": "bulat",
+   "suara": "Charon",
+   "arahan": "berat, tenang, dan serius"
+  }
+ },
+ "premis": "Kunci kedua bernomor 18 jatuh dari kaleng Bapak. Begitu melihat angkanya, Raka pucat dan minta kunci itu dibuang.",
+ "rahasia": "Kunci 18 membuka lemari kecil di warung tua tempat Bapak dulu jualan. Isinya tumpukan kuitansi rumah sakit Bapak selama tiga tahun, semuanya dibayar diam-diam oleh Raka dengan berutang. Lima miliar itu habis bukan cuma buat gaya: sebagian besar untuk melunasi utang biaya rumah sakit. Raka pura-pura sombong dan jarang pulang karena malu dan nggak mau Bayu tahu. Bapak tahu semuanya.",
+ "part": [
+  {
+   "judul": "Kunci Kedua",
+   "ringkasan": "Bayu menunjukkan kunci 18 ke Raka. Raka yang biasanya cerewet mendadak pucat, gelasnya jatuh, dan minta kunci itu dibuang saja.",
+   "petunjuk": "Raka langsung mengenali nomor itu sebelum Bayu menyebutkannya.",
+   "gantungan": "Bang Raka takut sama kunci ini. Kenapa?"
+  },
+  {
+   "judul": "Raka Pergi Tiap Malam",
+   "ringkasan": "Bayu diam-diam mengikuti Raka malam-malam. Raka ternyata masuk ke rumah sakit tempat Bapak dulu dirawat, dan petugas di sana menyapa dia dengan akrab.",
+   "petunjuk": "Petugas menyebut Raka sudah tiga tahun sering ke sana.",
+   "gantungan": "Ngapain Bang Raka ke rumah sakit tiap malam?"
+  },
+  {
+   "judul": "Tagihan Atas Nama Raka",
+   "ringkasan": "Bayu menemukan tagihan lama di laci kafe, atas nama Raka, jumlahnya besar sekali. Bayu mengira Raka berutang karena judi atau gaya hidup, lalu mereka bertengkar.",
+   "petunjuk": "Tanggal tagihan itu sama dengan masa Bapak sakit.",
+   "gantungan": "Utang apa sebesar itu?"
+  },
+  {
+   "judul": "Jangan Dibuka",
+   "ringkasan": "Bu Ratna mengantar Bayu ke warung tua Bapak. Di sana ada lemari kecil nomor delapan belas. Saat kunci mau diputar, Raka datang lari-lari dan memohon supaya jangan dibuka.",
+   "petunjuk": "Raka bilang: gue lebih baik lo benci daripada lo tahu.",
+   "gantungan": "Tebakan terakhir: isi lemarinya apa?"
+  },
+  {
+   "judul": "Isi Lemari Delapan Belas",
+   "ringkasan": "Lemari dibuka: kuitansi rumah sakit tiga tahun, semua dibayar Raka. Bayu sadar selama ini salah menilai kakaknya. Mereka berpelukan. Lalu di dasar lemari ada foto lama berisi tiga anak kecil.",
+   "petunjuk": "Semua petunjuk sejak Part 6 terjawab.",
+   "gantungan": "Di foto itu ada tiga anak. Padahal kami cuma berdua. Siapa anak ketiga?"
+  }
+ ],
+ "ringkasan_akhir": "Kunci 18 membuka lemari di warung tua berisi kuitansi rumah sakit Bapak yang selama tiga tahun dibayar diam-diam oleh Raka. Raka dan Bayu berdamai dan akur, walau masih suka saling ledek.",
+ "misteri_berikut": "Di dasar lemari ada foto lama: Bapak dengan tiga anak kecil, padahal Raka dan Bayu cuma dua bersaudara."
+}

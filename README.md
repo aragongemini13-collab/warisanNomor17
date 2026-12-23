@@ -11,7 +11,7 @@ Seri animasi misteri bersambung. **1 part tayang setiap 4 hari**, dicek tiap har
 Selama `ZERNIO_AKUN` kosong, tidak ada yang diposting. Akun yang tidak disebut tidak pernah dipakai.
 
 ## Cara kerja
-- `cerita/<cerita>/part-N/episode.json`: naskah + adegan. Part 1-5 Warisan 17 sudah ada. Setelah tamat, Gemini membuat cerita baru (5 part, jawaban dikunci di `cerita.json`).
+- `cerita/<cerita>/part-N/episode.json`: naskah + adegan. Part 1-5 Warisan 17 sudah ada. Serial ini tidak berhenti: tiap 5 part satu misteri terjawab dan misteri baru muncul. Raka & Bayu tetap, nomor part lanjut terus. `musim-2` (kunci 18, Part 6-10) kerangkanya sudah ada; musim 3 dan seterusnya dibuat Gemini.
 - `pipeline/`: jadwal, naskah, pemeriksa, suara, musik, pembuatan video, posting.
 - `mesin/`: tokoh, lokasi, benda, efek, subtitle.
 - `status.json`: catatan part yang sudah tayang + `jeda_hari`. Hasil video ada di Releases.
