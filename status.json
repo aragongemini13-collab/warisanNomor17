@@ -1,5 +1,12 @@
 {
  "jeda_hari": 4,
- "cerita": ["warisan-17"],
- "part": {}
+ "cerita": [
+  "warisan-17"
+ ],
+ "part": {
+  "warisan-17/1": {
+   "status": "siap",
+   "tanggal": "2026-12-23"
+  }
+ }
 }
