@@ -1,0 +1,26 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:Teks;src:url(../font/ArchivoBlack-Regular.ttf)}</style><canvas id=c width=1080 height=1920></canvas>
+<script src=../mesin/gambar.js></script><script src=../mesin/orang.js></script><script src=../mesin/benda.js></script><script src=../mesin/lokasi.js></script><script src=../mesin/teks.js></script><script src=../mesin/adegan.js></script>
+<script>
+window.siap=document.fonts.load('40px Teks');
+const KUNCI=(x,y,k,r)=>g(x,y,k,r,()=>{key("");el(-90,-10,15,15,O,0);pa("M-98 -4 L-82 -4 L-76 26 L-104 26z",O,0)});
+const kan=(w,h)=>{cv.width=w;cv.height=h;c.setTransform(1,0,0,1,0,0);T={segments:[],env:[]};f=0;t=.55};
+const sinar=(cx,cy,R,col)=>{c.fillStyle=col;for(let i=0;i<18;i++){const a=i*PI/9;c.beginPath();c.moveTo(cx,cy);c.lineTo(cx+R*cos(a),cy+R*sin(a));c.lineTo(cx+R*cos(a+.17),cy+R*sin(a+.17));c.fill()}};
+function wajah(){ // ruang 540x540, aman untuk potongan lingkaran
+ c.fillStyle="#f2b544";c.fillRect(0,0,540,540);al(.35,()=>sinar(270,300,600,"#ffe08a"));
+ c.save();c.beginPath();c.moveTo(292,-10);c.lineTo(550,-10);c.lineTo(550,550);c.lineTo(248,550);c.closePath();c.clip();c.fillStyle="#3f8f86";c.fillRect(0,0,540,540);al(.35,()=>sinar(270,300,600,"#7cc7b6"));c.restore();
+ pa("M292 -10 L248 550",0,12);
+ g(160,712,1.56,-2,()=>orang("raka",{m:"laugh",look:.6,seed:1,still:1}));g(388,716,1.56,2,()=>orang("bayu",{m:"hold",look:-1,seed:2,still:1}));
+ KUNCI(262,452,.86,-10)}
+window.profil=()=>{kan(1080,1080);c.scale(2,2);wajah();return cv.toDataURL('image/png')};
+const logo=(x,y,s)=>g(x,y,s,0,()=>{teksTebal("SAUDARA",0,0,92,"#fff",22);teksTebal("SEKANDUNG",0,88,76,"#ffd56b",20);KUNCI(-14,136,.42,0)});
+window.logoT=()=>{kan(1400,760);c.scale(2,2);logo(350,130,1.18);return cv.toDataURL('image/png')};
+window.lembar=()=>{kan(1600,1500);c.fillStyle="#2b1a35";c.fillRect(0,0,1600,1500);al(.12,()=>sinar(800,420,1800,"#f2b544"));
+ const bulat=(x,y,r)=>{c.save();c.beginPath();c.arc(x,y,r,0,7);c.clip();c.translate(x-r,y-r);c.scale(r/270,r/270);wajah();c.restore();el(x,y,r,r,0,r*.035,"#fff")};
+ bulat(420,420,310);logo(1160,340,1.28);
+ c.font='30px Teks';teksTebal("DRAMA MISTERI BERSAMBUNG",1160,650,33,"#fff",9);
+ teksTebal("DI KOLOM KOMENTAR",400,850,26,"#cbb8d6",.01);bulat(260,960,60);bulat(400,960,42);bulat(510,960,28);
+ teksTebal("WARNA",1130,850,26,"#cbb8d6",.01);["#f2b544","#3f8f86","#d9503f","#f4efe6","#3a1f3d"].forEach((q,i)=>{rc(850+i*118,890,100,100,q,18,5,"#fff");c.font='bold 17px "DejaVu Sans"';tx(q.toUpperCase(),900+i*118,1024,16,"#fff")});
+ rc(120,1100,1360,300,"#fff8ea",28,0);c.save();c.beginPath();c.arc(290,1250,95,0,7);c.clip();c.translate(195,1155);c.scale(95/270,95/270);wajah();c.restore();
+ tx("Saudara Sekandung | Misteri",430,1195,36,O,0,'left');tx("@saudarasekandung.id",430,1240,26,"#8a7a92",0,'left');["Satu bapak, dua anak, banyak rahasia","Part baru tiap 4 hari, tebak yuk!"].forEach((s,i)=>{c.font='27px "DejaVu Sans"';c.fillStyle=O;c.textAlign='left';c.fillText(s,430,1298+i*42)});
+ return cv.toDataURL('image/png')};
+</script>
