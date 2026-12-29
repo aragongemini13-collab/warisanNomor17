@@ -1,5 +1,5 @@
 # Warisan Nomor 17 (otomatis)
-Seri animasi misteri bersambung. **1 part tayang setiap 4 hari**, dicek tiap hari 19.10 WIB oleh workflow *Warisan Otomatis*.
+Seri animasi misteri bersambung. **1 part tayang setiap 2 hari**, dicek tiap hari 19.10 WIB oleh workflow *Warisan Otomatis*.
 
 ## Yang perlu diisi (Settings > Secrets and variables > Actions)
 | Jenis | Nama | Isi |

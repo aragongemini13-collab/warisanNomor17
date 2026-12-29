@@ -1,5 +1,5 @@
 name: "Warisan Otomatis"
-# Dicek tiap hari 19.10 WIB; tayang 1 part setiap 4 hari (jeda_hari di status.json).
+# Dicek tiap hari 19.10 WIB; tayang 1 part setiap 2 hari (jeda_hari di status.json).
 # Secret : GEMINI_API_KEY (suara & naskah), ZERNIO_API_KEY (posting)
 # Tujuan = semua akun yang terhubung di ZERNIO_API_KEY. Variable ZERNIO_AKUN (opsional) untuk membatasi.
 on:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       mode: {description: 'normal = sesuai jadwal | buat_ulang = render ulang tanpa posting | uji = tes tanpa Gemini & tanpa posting | cek = lihat akun Zernio | uji_cadangan = tes suara cadangan tanpa posting | uji_naskah = lihat contoh tulisan Gemini tanpa disimpan | tempel_tanda = tambah nama akun di video yang sudah siap', type: choice, options: [normal, buat_ulang, uji, cek, tempel_tanda, uji_naskah, uji_cadangan], default: normal}
-      part: {description: 'Part tertentu, mis. warisan-17/2. Diisi + mode normal = tayang sekarang tanpa menunggu 4 hari', required: false, default: ''}
+      part: {description: 'Part tertentu, mis. warisan-17/2. Diisi + mode normal = tayang sekarang tanpa menunggu jadwal', required: false, default: ''}
 permissions: {contents: write, issues: write}
 concurrency: {group: otomatis, cancel-in-progress: false}
 jobs:

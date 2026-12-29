@@ -17,7 +17,7 @@ def catat(tx):
     log(tx)
     if os.environ.get('GITHUB_STEP_SUMMARY'): open(os.environ['GITHUB_STEP_SUMMARY'], 'a').write(tx + '\n\n')
 def siaga(st):
-    """Stok naskah: selalu 4 part di depan (sekitar 16 hari), jadi kegagalan Gemini punya banyak hari untuk dicoba lagi.
+    """Stok naskah: selalu 4 part di depan (sekitar 8 hari), jadi kegagalan Gemini punya banyak hari untuk dicoba lagi.
     Tidak pernah menghentikan posting: semua kesalahan hanya dicatat."""
     if st.get('penulis') != 'gemini' or not os.environ.get('GEMINI_API_KEY'): return
     try:
