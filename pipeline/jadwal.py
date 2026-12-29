@@ -72,6 +72,6 @@ def pilih():
 def main():
     if sys.argv[1] == 'pilih': return pilih()
     st = baca(F); idp = sys.argv[2]; v = st['part'].setdefault(idp, {}); v['status'] = sys.argv[1]; v['tanggal'] = kini().isoformat()
-    if len(sys.argv) > 3: v['tautan'] = baca(sys.argv[3])
+    if len(sys.argv) > 3: h = baca(sys.argv[3]); v['tanggal'] = h.pop('_tanggal', v['tanggal']); v['tautan'] = h
     tulis(F, st)
 if __name__ == '__main__': main()

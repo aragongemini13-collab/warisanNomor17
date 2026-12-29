@@ -1,10 +1,11 @@
 name: "Warisan Otomatis"
-# Dicek tiap hari 19.10 WIB; tayang 1 part setiap 2 hari (jeda_hari di status.json).
+# Dicek dini hari & pagi; tayang 1 part setiap 2 hari (jeda_hari). Zernio yang menerbitkan jam 19.10 WIB (jam_tayang di status.json).
 # Secret : GEMINI_API_KEY (suara & naskah), ZERNIO_API_KEY (posting)
 # Tujuan = semua akun yang terhubung di ZERNIO_API_KEY. Variable ZERNIO_AKUN (opsional) untuk membatasi.
 on:
   schedule:
-    - cron: '10 12 * * *'
+    - cron: '20 17 * * *'   # 00.20 WIB. GitHub sering telat 5-10 jam, jadi dimulai dini hari
+    - cron: '40 23 * * *'   # 06.40 WIB, cadangan kalau yang pertama terlewat
   workflow_dispatch:
     inputs:
       mode: {description: 'normal = sesuai jadwal | buat_ulang = render ulang tanpa posting | uji = tes tanpa Gemini & tanpa posting | cek = lihat akun Zernio | uji_cadangan = tes suara cadangan tanpa posting | uji_naskah = lihat contoh tulisan Gemini tanpa disimpan | tempel_tanda = tambah nama akun di video yang sudah siap', type: choice, options: [normal, buat_ulang, uji, cek, tempel_tanda, uji_naskah, uji_cadangan], default: normal}
@@ -29,6 +30,12 @@ jobs:
       - run: |
           pip install -q -r requirements.txt
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Cek hasil part yang kemarin dijadwalkan
+        if: env.ZERNIO_API_KEY != '' && (github.event_name == 'schedule' || inputs.mode == 'normal')
+        run: |
+          python3 pipeline/posting.py periksa_jadwal
+          git add status.json; git diff --cached --quiet || { git commit -qm "status tayang diperbarui"; git push -q; }
+          if [ -f masalah.txt ]; then gh issue create --title "TikTok menolak video ($(date +%F))" --body-file masalah.txt; rm masalah.txt; fi
       - id: p
         name: Tentukan pekerjaan hari ini
         env: {IN_MODE: '${{ inputs.mode }}', IN_PART: '${{ inputs.part }}'}
@@ -70,7 +77,7 @@ jobs:
           git add status.json; git commit -qm "$ID: video siap"; git push -q
       - name: Posting
         if: contains(fromJSON('["posting","buat_posting"]'), steps.p.outputs.aksi)
-        env: {ID: '${{ steps.p.outputs.id }}'}
+        env: {ID: '${{ steps.p.outputs.id }}', LANGSUNG: "${{ inputs.part != '' && 'ya' || '' }}"}
         run: |
           simpan(){ git add status.json; git commit -qm "$ID: $1"; git pull -q --rebase; git push -q; }
           [ -f hasil/video.mp4 ] || gh release download "$(echo "$ID" | tr / -)" -D hasil

@@ -52,6 +52,7 @@ def req(m, u, **k):
     if mode == 'tolak': return R(400, 'x')
     kirim.append(k['json']); return R(200, {'post': {'platforms': [{'status': 'published', 'platformPostUrl': 'http://t'}]}})
 h = D + '/h'; os.makedirs(h); [open(f'{h}/{x}', 'w').write('x') for x in ('video.mp4', 'sampul.png')]; json.dump({**json.load(open(A + '/cerita/warisan-17/part-1/episode.json'))['caption'], 'pertanyaan': 'q?'}, open(h + '/caption.json', 'w'))
+asli = datetime.datetime(2027, 1, 1, 20, 0); posting.sekarang = lambda: asli
 for mode, kode in (('ok', 0), ('putus', 4), ('tolak', 3)):
     sys.argv = ['x', h, h + '/o.json']
     with M.patch.dict(os.environ, {'ZERNIO_API_KEY': 'x', 'ZERNIO_AKUN': '@warisan17'}), M.patch.object(requests, 'request', req), M.patch.object(posting.subprocess, 'run'):
@@ -59,4 +60,19 @@ for mode, kode in (('ok', 0), ('putus', 4), ('tolak', 3)):
         except SystemExit as e: c = e.code
     eq(c, kode)
 eq([x['platforms'][0]['accountId'] for x in kirim], ['2'])
-with M.patch.dict(os.environ, {'ZERNIO_AKUN': ''}): eq([a[2] for a in posting.dipilih([('tiktok', 'dimasnarik30', '1'), ('tiktok', 'arsipbumi.id', '4'), ('tiktok', 'saudarasekandung.id', '5')])], ['5']); print('posting OK (hanya akun yang disebut)'); shutil.rmtree(D)
+with M.patch.dict(os.environ, {'ZERNIO_AKUN': ''}): eq([a[2] for a in posting.dipilih([('tiktok', 'dimasnarik30', '1'), ('tiktok', 'arsipbumi.id', '4'), ('tiktok', 'saudarasekandung.id', '5')])], ['5']); print('posting OK (hanya akun yang disebut)')
+# jadwal jam tayang
+for jam, mau in (((0, 40), (1, 19, 10)), ((10, 30), (1, 19, 10)), ((19, 7), None), ((21, 0), None), ((23, 0), (2, 19, 10))):
+    posting.sekarang = lambda: datetime.datetime(2027, 1, 1, *jam); w = posting.waktu_tayang(); eq(w and (w.day, w.hour, w.minute), mau)
+posting.sekarang = lambda: datetime.datetime(2027, 1, 1, 1, 0); kirim.clear(); mode = 'ok'; lama = req
+def req2(m, u, **k):
+    if u.endswith('/posts') and m == 'POST': kirim.append(k['json']); return R(201, {'post': {'_id': 'P1', 'status': 'scheduled'}})
+    if u.endswith('/posts/P1'): return R(200, {'post': {'platforms': [{'status': nasib, 'platformPostUrl': 'http://t'}]}})
+    return lama(m, u, **k)
+for nasib, st_ in (('published', 'tayang'), ('failed', 'siap')):
+    sys.argv = ['x', h, h + '/o.json']
+    with M.patch.dict(os.environ, {'ZERNIO_API_KEY': 'x', 'ZERNIO_AKUN': 'warisan17'}), M.patch.object(requests, 'request', req2), M.patch.object(posting.subprocess, 'run'):
+        posting.main(); eq((kirim[-1].get('scheduledFor'), kirim[-1].get('timezone'), 'publishNow' in kirim[-1]), ('2027-01-01T19:10:00', 'Asia/Jakarta', False))
+        sys.argv = ['x', 'tayang', 'warisan-17/2', h + '/o.json']; jadwal.main(); eq(json.load(open(D + '/status.json'))['part']['warisan-17/2'], {'status': 'tayang', 'tanggal': '2027-01-01', 'tautan': {'tiktok:warisan17': 'scheduled P1'}})
+        posting.periksa_jadwal(); eq(json.load(open(D + '/status.json'))['part']['warisan-17/2']['status'], st_)
+print('jam tayang OK: dikirim dini hari, terbit 19.10'); shutil.rmtree(D)
