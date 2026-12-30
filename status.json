@@ -33,8 +33,11 @@
    }
   },
   "warisan-17/4": {
-   "status": "mengirim",
-   "tanggal": "2026-12-31"
+   "status": "tayang",
+   "tanggal": "2026-12-31",
+   "tautan": {
+    "tiktok:saudarasekandung.id": "scheduled 6b358a4f7ddaaaba9a29b505"
+   }
   }
  }
 }
