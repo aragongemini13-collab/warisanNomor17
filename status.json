@@ -40,8 +40,11 @@
    }
   },
   "warisan-17/5": {
-   "status": "mengirim",
-   "tanggal": "2027-01-02"
+   "status": "tayang",
+   "tanggal": "2027-01-02",
+   "tautan": {
+    "tiktok:saudarasekandung.id": "scheduled 6b382d083a42cdd881b136f1"
+   }
   }
  }
 }
